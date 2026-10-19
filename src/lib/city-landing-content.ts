@@ -122,6 +122,246 @@ const cities: CityProfile[] = [
     officeAnswer:
       'Shribi’s office is in Mathura. Mumbai projects run remotely, with visits arranged when a room full of stakeholders will shorten the work.',
   },
+  {
+    slug: 'aligarh',
+    name: 'Aligarh',
+    state: 'Uttar Pradesh',
+    region: 'Aligarh and nearby western Uttar Pradesh',
+    audience: 'lock and hardware makers, colleges, clinics, and trading firms',
+    context:
+      'Aligarh businesses sell locks, hardware, and services well beyond the city, and colleges and clinics need sites and systems their own staff can run. Shribi builds that work from Mathura and reviews it with Aligarh teams on a weekly cadence.',
+    meet: 'Start on a video call, and plan an Aligarh visit when a workshop will save a week of messages.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. We do not list an Aligarh street address. Aligarh clients work with us remotely, and we travel for a workshop when the project needs it.',
+  },
+  {
+    slug: 'hathras',
+    name: 'Hathras',
+    state: 'Uttar Pradesh',
+    region: 'Hathras and the Mathura–Aligarh belt',
+    audience: 'spice traders, small manufacturers, schools, and family shops',
+    context:
+      'Hathras trade still runs through mandis, family firms, and a lot of phone follow-up. Shribi is based a short trip away in Mathura, so a review can happen in Hathras or at our office, with the build continuing between meetings.',
+    meet: 'Meet in Hathras or at the Mathura office, or start on a video call.',
+    officeAnswer:
+      'Shribi’s office is in Mathura, a short trip from Hathras. We meet Hathras clients there, in Hathras, or on a video call. We do not list a separate Hathras street address.',
+  },
+  {
+    slug: 'kosi-kalan',
+    name: 'Kosi Kalan',
+    state: 'Uttar Pradesh',
+    region: 'Kosi Kalan, Kotwan, and the NH-19 stretch toward Hodal',
+    audience: 'highway traders, workshops, and growing local brands',
+    context:
+      'Kosi Kalan sits on NH-19 in Mathura district, between the city and the Haryana border. Traders and workshops here need a site or a simple system more than a long pitch. Shribi’s office is a short drive down the same highway.',
+    meet: 'Visit the Mathura office, meet in Kosi Kalan, or start on a video call.',
+    officeAnswer:
+      'Shribi’s office is in Mathura, a short trip from Kosi Kalan. We meet clients there, in Kosi Kalan, or on a video call. We do not list a separate Kosi Kalan street address.',
+  },
+  {
+    slug: 'kotwan',
+    name: 'Kotwan',
+    state: 'Uttar Pradesh',
+    region: 'Kotwan, Kosi Kalan, and the Mathura–Hodal highway',
+    audience: 'local traders, workshops, and family businesses along NH-19',
+    context:
+      'Kotwan is on the same Mathura–Delhi highway stretch as Kosi Kalan. Most work here is trade and small operations that still live in registers and WhatsApp. Shribi is based in Mathura, close enough for an in-person review without a city office in Kotwan.',
+    meet: 'Meet at the Mathura office or in Kotwan, or start on a video call.',
+    officeAnswer:
+      'Shribi’s office is in Mathura, a short trip from Kotwan. We do not list a Kotwan street address. Reviews happen at our Mathura office, in Kotwan, or on a video call.',
+  },
+  {
+    slug: 'ghaziabad',
+    name: 'Ghaziabad',
+    state: 'Uttar Pradesh',
+    region: 'Ghaziabad and the NCR industrial belt',
+    audience: 'manufacturers, distributors, and operations teams',
+    context:
+      'Ghaziabad companies usually already have orders, branches, and a process held together by sheets. They need a website, an ERP-style system, or a staff app that matches that work. Shribi delivers from Mathura and meets in Ghaziabad when a workshop is the faster path.',
+    meet: 'Kick off on a call, then meet in Ghaziabad for discovery or rollout.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Ghaziabad work is remote-first, with visits scheduled for discovery, demos, and go-live. We do not list a Ghaziabad street address.',
+  },
+  {
+    slug: 'meerut',
+    name: 'Meerut',
+    state: 'Uttar Pradesh',
+    region: 'Meerut and western Uttar Pradesh',
+    audience: 'sports-goods makers, publishers, traders, and education groups',
+    context:
+      'Meerut businesses sell sports goods, print, and services across India, and a lot of that pipeline still sits with one salesperson’s phone. Shribi builds the site, CRM, or catalogue system from Mathura and reviews it with Meerut teams every week.',
+    meet: 'Share samples on a video call, and plan a Meerut visit around a milestone.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Meerut clients work with us remotely, and we travel for workshops when the project calls for it. We do not list a Meerut street address.',
+  },
+  {
+    slug: 'hodal',
+    name: 'Hodal',
+    state: 'Haryana',
+    region: 'Hodal and the Mathura–Palwal highway',
+    audience: 'highway traders, agri businesses, and local retailers',
+    context:
+      'Hodal is the Haryana town on NH-19 just beyond Mathura district. Trade here is local and highway-facing, and most follow-up still happens on calls. Shribi’s Mathura office is a short trip down the same road.',
+    meet: 'Meet in Hodal or at the Mathura office, or start on a video call.',
+    officeAnswer:
+      'Shribi’s office is in Mathura, a short trip from Hodal. We meet Hodal clients there, in Hodal, or on a video call. We do not list a separate Hodal street address.',
+  },
+  {
+    slug: 'palwal',
+    name: 'Palwal',
+    state: 'Haryana',
+    region: 'Palwal and the Delhi–Agra highway',
+    audience: 'logistics firms, traders, and local manufacturers',
+    context:
+      'Palwal sits on the Delhi–Agra corridor, so a lot of businesses here move goods as much as they sell locally. Shribi builds the website or operations system from Mathura and meets Palwal teams in town or at our office when a review should be in the room.',
+    meet: 'Start on a call, then meet in Palwal or at the Mathura office.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. We work with Palwal companies remotely and meet in Palwal or Mathura when a project needs an on-site review. We do not list a Palwal street address.',
+  },
+  {
+    slug: 'ballabhgarh',
+    name: 'Ballabhgarh',
+    state: 'Haryana',
+    region: 'Ballabhgarh and the Faridabad industrial belt',
+    audience: 'factory owners, suppliers, and industrial service firms',
+    context:
+      'Ballabhgarh runs on factories, vendors, and dispatch. The useful software is usually stock, orders, and a site that purchasing teams can trust. Shribi builds that from Mathura and visits Ballabhgarh for kickoff or training.',
+    meet: 'Review drawings and workflows on a call, and meet in Ballabhgarh when the floor team should be in the room.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Ballabhgarh projects are remote-first, with visits for discovery and training. We do not list a Ballabhgarh street address.',
+  },
+  {
+    slug: 'sohna',
+    name: 'Sohna',
+    state: 'Haryana',
+    region: 'Sohna and southern Gurugram',
+    audience: 'developers, local brands, and growing commercial teams',
+    context:
+      'Sohna is growing along the southern Gurugram road, with new commercial work beside older local trade. Teams here need a clear website or a small business system more than a large product pitch. Shribi delivers from Mathura, with visits to Sohna when they help.',
+    meet: 'Start on a video call, and meet in Sohna for a workshop or handover.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Sohna work is remote, with visits arranged for discovery or training. We do not list a Sohna street address.',
+  },
+  {
+    slug: 'bharatpur',
+    name: 'Bharatpur',
+    state: 'Rajasthan',
+    region: 'Bharatpur and the Rajasthan side of the Mathura border',
+    audience: 'hotels, travel desks, agri traders, and family businesses',
+    context:
+      'Bharatpur is a short trip from Mathura, with tourism, trade, and family firms that still take bookings and orders by phone. Shribi can review the work in Bharatpur or at the Mathura office and keep building between those meetings.',
+    meet: 'Meet in Bharatpur or at the Mathura office, or start on a video call.',
+    officeAnswer:
+      'Shribi’s office is in Mathura, a short trip from Bharatpur. We meet Bharatpur clients there, in Bharatpur, or on a video call. We do not list a separate Bharatpur street address.',
+  },
+  {
+    slug: 'gwalior',
+    name: 'Gwalior',
+    state: 'Madhya Pradesh',
+    region: 'Gwalior and northern Madhya Pradesh',
+    audience: 'traders, education groups, hotels, and established family firms',
+    context:
+      'Gwalior companies sell through showrooms, institutions, and repeat buyers across Madhya Pradesh. Shribi designs the website, business system, or app from Mathura and stays on a weekly review rhythm with the Gwalior team.',
+    meet: 'Run the project on calls and shared builds, and visit Gwalior when a workshop is worth the trip.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. We do not run a Gwalior office. Gwalior projects are delivered remotely, with visits arranged for discovery or training.',
+  },
+  {
+    slug: 'jhansi',
+    name: 'Jhansi',
+    state: 'Uttar Pradesh',
+    region: 'Jhansi and Bundelkhand',
+    audience: 'traders, institutions, and regional service businesses',
+    context:
+      'Jhansi businesses serve Bundelkhand and the routes through the city. A lot of enquiries, billing, and follow-up still sit in separate books. Shribi builds the site or system from Mathura and reviews it with Jhansi teams on a fixed weekly call.',
+    meet: 'Start on a video call, and plan a Jhansi visit around discovery or training.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Jhansi clients collaborate remotely. We travel for a workshop when the project needs it. We do not list a Jhansi street address.',
+  },
+  {
+    slug: 'firozabad',
+    name: 'Firozabad',
+    state: 'Uttar Pradesh',
+    region: 'Firozabad and the glassware belt near Agra',
+    audience: 'glassware makers, exporters, and trading houses',
+    context:
+      'Firozabad sells glassware to buyers who never visit the factory. Catalogues, dealer orders, and dispatch updates are the real product. Shribi is based in Mathura, a short trip away, and builds the site or order system those workshops actually need.',
+    meet: 'Meet in Firozabad or at the Mathura office, or start with catalogue samples on a call.',
+    officeAnswer:
+      'Shribi’s office is in Mathura, a short trip from Firozabad. We meet clients there, in Firozabad, or on a video call. We do not list a separate Firozabad street address.',
+  },
+  {
+    slug: 'khurja',
+    name: 'Khurja',
+    state: 'Uttar Pradesh',
+    region: 'Khurja and the Bulandshahr ceramics belt',
+    audience: 'pottery makers, ceramic exporters, and dealer networks',
+    context:
+      'Khurja’s ceramics business depends on catalogues, dealer repeats, and export paperwork that often lives in photos and WhatsApp. Shribi builds the website or order system from Mathura and reviews samples with Khurja teams before the public site goes live.',
+    meet: 'Share a product list on a call, then meet in Khurja if a workshop will unblock the catalogue.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Khurja projects run remotely, with visits for catalogue reviews and training. We do not list a Khurja street address.',
+  },
+  {
+    slug: 'jewar',
+    name: 'Jewar',
+    state: 'Uttar Pradesh',
+    region: 'Jewar and the Noida International Airport corridor',
+    audience: 'land and project teams, local businesses, and new commercial operators',
+    context:
+      'Jewar is changing quickly around the airport corridor. Teams need project sites, enquiry flows, and simple operating systems before the area fills in. Shribi builds that from Mathura and meets in Jewar when a site visit is the useful next step.',
+    meet: 'Start on a call, then meet in Jewar when the project or the site should be seen in person.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. We do not list a Jewar street address. Jewar clients work remotely with us, and we visit for workshops or site reviews when they help.',
+  },
+  {
+    slug: 'faridabad',
+    name: 'Faridabad',
+    state: 'Haryana',
+    region: 'Faridabad and the NCR industrial belt',
+    audience: 'manufacturers, suppliers, and multi-branch operators',
+    context:
+      'Faridabad factories and suppliers already have customers. The gap is usually a trustworthy website plus stock, dispatch, and dealer follow-up that is not trapped in one inbox. Shribi builds that from Mathura and visits Faridabad for kickoff or go-live.',
+    meet: 'Work remotely week to week, and meet in Faridabad for discovery or rollout.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Faridabad work is remote-first, with visits scheduled for discovery, demos, and go-live. We do not list a Faridabad street address.',
+  },
+  {
+    slug: 'bulandshahr',
+    name: 'Bulandshahr',
+    state: 'Uttar Pradesh',
+    region: 'Bulandshahr, Khurja, and western Uttar Pradesh',
+    audience: 'agri traders, local manufacturers, and family businesses',
+    context:
+      'Bulandshahr trade runs through mandis, family firms, and the ceramics work around Khurja. Owners need a site buyers can trust and a system that is clearer than a register. Shribi delivers that from Mathura, with visits when a workshop beats another call.',
+    meet: 'Review on a video call, or plan a Bulandshahr visit around a milestone.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Bulandshahr clients work with us remotely, and we travel for workshops when the project calls for it. We do not list a Bulandshahr street address.',
+  },
+  {
+    slug: 'bhiwadi',
+    name: 'Bhiwadi',
+    state: 'Rajasthan',
+    region: 'Bhiwadi and the Rajasthan–Haryana industrial border',
+    audience: 'factory teams, vendors, and industrial service firms',
+    context:
+      'Bhiwadi is an industrial town. The useful build is usually vendor coordination, dispatch, and a site that buyers from outside Rajasthan can read. Shribi does that work from Mathura and comes to Bhiwadi when the plant team should review the flow in person.',
+    meet: 'Start with the current order flow on a call, and meet in Bhiwadi for a floor review if it will shorten the scope.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. We do not run a Bhiwadi office. Bhiwadi projects are delivered remotely, with visits arranged for discovery or training.',
+  },
+  {
+    slug: 'neemrana',
+    name: 'Neemrana',
+    state: 'Rajasthan',
+    region: 'Neemrana and the NH-48 industrial belt',
+    audience: 'manufacturing units, vendor teams, and plant operations staff',
+    context:
+      'Neemrana’s industrial belt runs on shifts, vendors, and buyers who are not in the same town. A plant site, a dispatch screen, or a staff app is more useful than a brochure. Shribi builds those from Mathura and visits Neemrana when a workshop should happen on site.',
+    meet: 'Kick off on a video call and schedule a Neemrana visit only when the plant team needs to be in the room.',
+    officeAnswer:
+      'Shribi’s office is in Mathura. Neemrana clients collaborate remotely. We travel for a workshop or training session when the project needs it. We do not list a Neemrana street address.',
+  },
 ]
 
 const serviceOrder: ServiceKind[] = ['website', 'software', 'mobile']
@@ -422,6 +662,7 @@ export const cityLandingPages: ServiceLandingContent[] = cities.flatMap((city) =
 export const locationCityOrder = cities.map((city) => ({
   slug: city.slug,
   name: city.name,
+  state: city.state,
 }))
 
 export function citySlugFromLanding(slug: string) {

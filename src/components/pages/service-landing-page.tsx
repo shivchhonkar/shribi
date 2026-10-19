@@ -1,6 +1,8 @@
 import type { CSSProperties } from 'react'
 import Link from 'next/link'
 
+import TechStack from '@/components/home/tech-stack'
+import CitiesSection from '@/components/shared/cities-section'
 import { ServiceCard } from '@/components/shared/service-card'
 import {
   getRelatedServiceLandings,
@@ -215,6 +217,10 @@ export default function ServiceLandingPageContent({ slug }: { slug: string }) {
           </div>
         </div>
       </section>
+
+      {slug.includes('-company-in-') ? <CitiesSection /> : null}
+
+      <TechStack />
 
       <section className="section section-light" id="faq">
         <div className="container">

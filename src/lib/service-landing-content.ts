@@ -631,6 +631,7 @@ export function getLocationLandingGroups() {
   return locationCityOrder.map((city) => ({
     slug: city.slug,
     name: city.name,
+    state: city.state,
     pages: allLandingPages
       .filter((page) => citySlugFromLanding(page.slug) === city.slug)
       .sort((a, b) => landingServiceRank(a.slug) - landingServiceRank(b.slug)),
