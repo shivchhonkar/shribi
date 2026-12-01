@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 import TechStack from '@/components/home/tech-stack'
 import CitiesSection from '@/components/shared/cities-section'
-import { ServiceCard } from '@/components/shared/service-card'
+import { Arrow, CtaBand, Eyebrow, Marquee, PageBanner, ProcessSteps, unsplash } from '@/components/shared/v2'
 import { coreServices, serviceIndustries } from '@/lib/content'
 import { serviceLandingPages } from '@/lib/service-landing-content'
 import { IndustryIcon } from '@/lib/industry-icons'
@@ -43,136 +43,178 @@ const whyPartnerItems = [
   },
 ]
 
-function serviceDelayClass(index: number) {
-  if (index === 1) return 'reveal-delay'
-  if (index === 2) return 'reveal-delay-2'
-  if (index === 3) return 'reveal-delay-3'
-  return ''
+const serviceImages: Record<string, { src: string; alt: string }> = {
+  '/website-development-services/': { src: unsplash('1499951360447-b19be8fe80f5', 1000), alt: 'A laptop and desktop set up for website design' },
+  '/mobile-app-development-services/': { src: unsplash('1512941937669-90a1b58e7e9c', 1000), alt: 'A smartphone showing mobile apps' },
+  '/billing-and-inventory-management-software/': { src: '/assets/thumbnails/billint-thumbnail.webp', alt: 'Billint billing and inventory dashboard' },
+  '/school-erp/': { src: '/assets/thumbnails/edufy-shribi.webp', alt: 'Shribi Edufy school ERP dashboard' },
+  '/real-estate-website-development/': { src: '/assets/thumbnails/zamiwala-thumbnail.webp', alt: 'Zamiwala real estate platform' },
+  '/ai-automation-and-integration/': { src: unsplash('1677442135703-1787eea5ce01', 1000), alt: 'An illustration of artificial intelligence on a circuit board' },
 }
+
+const marqueeItems = coreServices.map((service) => service.title)
 
 export default function ServicesPageContent() {
   return (
-    <>
-      <section className="services-hero" id="services-hero">
-        <div className="services-hero-banner-bg" aria-hidden="true">
-          <Image
-            src="/assets/services.webp"
-            alt=""
-            width={1400}
-            height={731}
-            priority
-            sizes="100vw"
-            decoding="async"
-          />
-        </div>
-        <div className="container services-hero-shell">
-          <div className="services-hero-grid">
-            <div className="services-hero-content">
-              {/* <p className="eyebrow">Our Services</p> */}
-              <h1>
-                Software solutions built for <span className="gradient-text">your business</span>
-              </h1>
-              <p className="services-hero-lead">
-                We design, develop and deliver smart, secure and scalable software solutions that streamline
-                operations, improve performance and accelerate growth.
-              </p>
-              <div className="services-hero-actions">
-                <a href="#core-services" className="btn btn-primary">Explore Services →</a>
-                <Link href="/contact/" className="btn btn-ghost">Talk to an Expert</Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+    <div className="hv">
+      <PageBanner
+        id="services-hero"
+        crumb="Services"
+        eyebrow="Our Services"
+        title={
+          <>
+            Software solutions built for <span className="hv-accent">your business</span>
+          </>
+        }
+        lead="We design, develop and deliver smart, secure and scalable software solutions that streamline operations, improve performance and accelerate growth."
+        actions={
+          <>
+            <a href="#core-services" className="btn btn-primary btn-arrow">
+              Explore Services <Arrow />
+            </a>
+            <Link href="/contact/" className="hv-text-link">
+              Talk to an Expert
+            </Link>
+          </>
+        }
+        photos={[
+          { src: unsplash('1607799279861-4dd421887fb3', 900), alt: 'A laptop screen showing application code', position: '40% center' },
+          { src: unsplash('1517245386807-bb43f82c33c4', 700), alt: 'A project discussion around a laptop' },
+        ]}
+      />
 
-      <section className="section section-services-dark" id="core-services">
+      <Marquee items={marqueeItems} />
+
+      {/* Core services as alternating rows */}
+      <section className="hv-section hv-rows" id="core-services">
         <div className="container">
-          <div className="section-header reveal">
-            <span className="section-tag">What We Do</span>
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>What We Do</Eyebrow>
             <h2>Our Core Services</h2>
             <p>End-to-end solutions tailored to your business needs.</p>
           </div>
-          <div className="services-grid">
-            {coreServices.map((service, i) => (
-              <ServiceCard
-                key={service.title}
-                icon={service.icon}
-                title={service.title}
-                description={service.description}
-                features={service.features}
-                href={service.href}
-                linkLabel={service.linkLabel}
-                delayClass={serviceDelayClass(i)}
-              />
-            ))}
+          <div className="hv-row-list">
+            {coreServices.map((service, i) => {
+              const image = serviceImages[service.href] || { src: '/assets/services.webp', alt: '' }
+              return (
+                <article key={service.title} className={`hv-row${i % 2 ? ' hv-row--flip' : ''}`}>
+                  <figure className="hv-row-media reveal">
+                    <Image src={image.src} alt={image.alt} fill sizes="(max-width: 900px) 90vw, 540px" />
+                    <span className="hv-row-num" aria-hidden="true">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                  </figure>
+                  <div className="hv-row-copy reveal reveal-delay">
+                    <h3>{service.title}</h3>
+                    <p>{service.description}</p>
+                    <ul className="hv-checks">
+                      {service.features.map((feature) => (
+                        <li key={feature}>{feature}</li>
+                      ))}
+                    </ul>
+                    <Link href={service.href} className="btn btn-primary btn-arrow">
+                      {service.linkLabel} <Arrow />
+                    </Link>
+                  </div>
+                </article>
+              )
+            })}
           </div>
         </div>
       </section>
 
-      <section className="section section-muted" id="industries">
+      {/* Why partner */}
+      <section className="hv-section hv-services hv-why-partner" id="why-partner">
+        <div className="container hv-split">
+          <div className="reveal">
+            <Eyebrow light>Why Partner With Shribi</Eyebrow>
+            <h2>Driving value for your business</h2>
+            <div className="hv-dark-list">
+              {whyPartnerItems.map((item) => (
+                <article key={item.title} className="hv-dark-item">
+                  <span className="hv-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+                      {item.icon}
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>{item.title}</h3>
+                    <p>{item.text}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+          <div className="hv-split-media reveal reveal-delay">
+            <figure className="hv-photo">
+              <Image src={unsplash('1629904853893-c2c8981a1dc5', 900)} alt="Developers reviewing code together" fill sizes="(max-width: 900px) 90vw, 520px" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      {/* Process */}
+      <section className="hv-section hv-process" id="process">
         <div className="container">
-          <div className="section-header reveal">
-            <span className="section-tag">Industries We Serve</span>
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Our Process</Eyebrow>
+            <h2>Step-by-step from idea to launch</h2>
+            <p>A clear, predictable way of working — so you always know what happens next.</p>
+          </div>
+          <ProcessSteps />
+        </div>
+      </section>
+
+      {/* Industries */}
+      <section className="hv-section hv-industries hv-industries--soft" id="industries">
+        <div className="container">
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Industries We Serve</Eyebrow>
             <h2>Industries We Serve with Our Technical Expertise</h2>
           </div>
-          <div className="industries-grid">
+          <div className="hv-industry-grid">
             {serviceIndustries.map((name) => (
-              <article key={name} className="industry-tile reveal">
-                <div className="industry-tile__icon">
-                  <IndustryIcon name={name} />
-                </div>
-                <h3>{name}</h3>
-              </article>
+              <div key={name} className="reveal">
+                <article className="hv-industry">
+                  <span className="hv-icon">
+                    <IndustryIcon name={name} />
+                  </span>
+                  <h3>{name}</h3>
+                </article>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section section-dark" id="why-partner">
+      {/* Focused pages */}
+      <section className="hv-section" id="service-pages">
         <div className="container">
-          <div className="section-header reveal">
-            <span className="section-tag">Why Partner With Shribi</span>
-            <h2>Driving value for your business</h2>
-          </div>
-          <div className="why-partner-grid">
-            {whyPartnerItems.map((item) => (
-              <article key={item.title} className={`why-partner-item reveal ${item.delay}`.trim()}>
-                <div className="why-partner-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    {item.icon}
-                  </svg>
-                </div>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section-muted" id="service-pages">
-        <div className="container">
-          <div className="section-header reveal">
-            <span className="section-tag">Explore Further</span>
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Explore Further</Eyebrow>
             <h2>Focused service pages</h2>
           </div>
-          <div className="landing-related reveal">
-            <ul>
-              <li>
-                <Link href="/shribi-talent/">Shribi Talent</Link>
-              </li>
-              <li>
-                <Link href="/shribi-workshop-in-college/">College Workshops</Link>
-              </li>
-              {serviceLandingPages
-                .filter((page) => !page.slug.includes('-company-in-'))
-                .map((page) => (
-                  <li key={page.slug}>
-                    <Link href={page.path}>{page.navLabel}</Link>
-                  </li>
-                ))}
-            </ul>
-          </div>
+          <ul className="hv-link-grid reveal">
+            <li>
+              <Link href="/shribi-talent/">
+                Shribi Talent <Arrow />
+              </Link>
+            </li>
+            <li>
+              <Link href="/shribi-workshop-in-college/">
+                College Workshops <Arrow />
+              </Link>
+            </li>
+            {serviceLandingPages
+              .filter((page) => !page.slug.includes('-company-in-'))
+              .map((page) => (
+                <li key={page.slug}>
+                  <Link href={page.path}>
+                    {page.navLabel} <Arrow />
+                  </Link>
+                </li>
+              ))}
+          </ul>
         </div>
       </section>
 
@@ -180,46 +222,22 @@ export default function ServicesPageContent() {
 
       <TechStack />
 
-      <section className="section section-dark services-cta-section">
-        <div className="container">
-          <div className="services-cta-banner reveal">
-            <div className="services-cta-text">
-              <span className="section-tag">Have a Project in Mind?</span>
-              <h2>Let&apos;s build something amazing together</h2>
-              <p>Share your idea and our team will get back to you to turn it into reality.</p>
-            </div>
-            <div className="services-cta-contact">
-              <a href={`mailto:${CONTACT_EMAIL}`} className="services-cta-link">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  width="18"
-                  height="18"
-                >
-                  <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-                {CONTACT_EMAIL}
-              </a>
-              <a href={`tel:${CONTACT_PHONE_TEL}`} className="services-cta-link">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  width="18"
-                  height="18"
-                >
-                  <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                </svg>
-                {CONTACT_PHONE}
-              </a>
-            </div>
-            <Link href="/contact/" className="btn btn-primary">Get in Touch →</Link>
-          </div>
-        </div>
-      </section>
-    </>
+      <CtaBand
+        eyebrow="Have a Project in Mind?"
+        title="Let's build something amazing together"
+        text="Share your idea and our team will get back to you to turn it into reality."
+        image={unsplash('1497366754035-f200968a6e72', 1400)}
+      >
+        <a href={`mailto:${CONTACT_EMAIL}`} className="hv-cta-link">
+          {CONTACT_EMAIL}
+        </a>
+        <a href={`tel:${CONTACT_PHONE_TEL}`} className="hv-cta-link">
+          {CONTACT_PHONE}
+        </a>
+        <Link href="/contact/" className="hv-pill-light btn-arrow">
+          Get in Touch <Arrow />
+        </Link>
+      </CtaBand>
+    </div>
   )
 }

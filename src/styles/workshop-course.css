@@ -1,7 +1,7 @@
 .page-services .workshop-course-hero {
   position: relative;
   padding: calc(var(--header-h) + 2.5rem) 0 2.5rem;
-  background: linear-gradient(135deg, #0a1628 0%, #0f2744 48%, #0a1929 100%);
+  background: linear-gradient(135deg, #051636 0%, #0a2a5c 48%, #051638 100%);
 }
 
 .page-services .workshop-course-hero__grid {
@@ -47,7 +47,7 @@
 
 .page-services .workshop-course-card__visual {
   position: relative;
-  background: #0f172a;
+  background: #061a44;
 }
 
 .page-services .workshop-course-card__visual img {
@@ -76,7 +76,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-services .workshop-course-card__body ul {
@@ -99,7 +99,7 @@
   content: "✓";
   position: absolute;
   left: 0;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
 }
 
@@ -156,7 +156,7 @@
   content: "•";
   position: absolute;
   left: 0;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
 }
 
@@ -176,7 +176,7 @@
 
 .page-services .workshop-course-stats strong {
   display: block;
-  color: #0f172a;
+  color: #061a44;
   font-size: 1.25rem;
   font-weight: 800;
 }
@@ -205,7 +205,7 @@
 }
 
 .page-services .section-services-dark .workshop-course-feature {
-  background: rgba(15, 23, 42, 0.45);
+  background: rgba(6, 26, 68, 0.45);
   border-color: rgba(148, 163, 184, 0.16);
 }
 
@@ -222,7 +222,7 @@
 .page-services .workshop-course-variant h3 {
   margin: 0 0 0.4rem;
   font-size: 1rem;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-services .workshop-course-feature p,
@@ -235,7 +235,7 @@
 
 .page-services .workshop-course-variant__duration {
   margin: 0 0 0.75rem;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.8125rem;
   font-weight: 700;
 }
@@ -259,7 +259,7 @@
   content: "✓";
   position: absolute;
   left: 0;
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-services .workshop-course-curriculum {
@@ -276,7 +276,7 @@
   display: flex;
   gap: 1rem;
   align-items: flex-start;
-  background: rgba(15, 23, 42, 0.4);
+  background: rgba(6, 26, 68, 0.4);
   border: 1px solid rgba(148, 163, 184, 0.14);
   border-radius: 12px;
   padding: 1rem 1.15rem;
@@ -326,13 +326,13 @@
 
 .page-services .workshop-course-mentor h3 {
   margin: 0 0 0.2rem;
-  color: #0f172a;
+  color: #061a44;
   font-size: 1.0625rem;
 }
 
 .page-services .workshop-course-mentor__role {
   margin: 0 0 0.45rem !important;
-  color: #2563eb !important;
+  color: #0a63f0 !important;
   font-size: 0.8125rem !important;
   font-weight: 700;
 }
@@ -385,7 +385,7 @@
 .page-services .workshop-course-enquire .contact-form textarea {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-services .workshop-course-enquire .contact-form select {
@@ -414,7 +414,7 @@
 .page-services .workshop-course-faq summary {
   cursor: pointer;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   font-size: 0.9375rem;
 }
 

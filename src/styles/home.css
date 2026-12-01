@@ -2,7 +2,7 @@
 
 body:has(.page-home) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-home {
@@ -12,10 +12,10 @@ body:has(.page-home) {
   --home-section-stack: clamp(1.5rem, 3vw, 2.25rem);
   --home-block-gap: clamp(2rem, 4vw, 3rem);
   --home-card-gap: 1.5rem;
-  --home-blue: #2563eb;
-  --home-navy: #0f172a;
+  --home-blue: #0a63f0;
+  --home-navy: #061a44;
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-home main {
@@ -41,22 +41,22 @@ body:has(.page-home) {
 
 .page-home .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-home .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-home .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-home .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-home .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 .page-home .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 /* Container & base section reset (override styles.css dark theme) */
@@ -88,7 +88,7 @@ body:has(.page-home) {
 }
 
 .page-home .section-contact {
-  background: linear-gradient(135deg, #0a1628 0%, #0f2744 55%, #0a1929 100%);
+  background: linear-gradient(135deg, #051636 0%, #0a2a5c 55%, #051638 100%);
 }
 
 .page-home .section-services {
@@ -96,11 +96,11 @@ body:has(.page-home) {
 }
 
 .page-home .section-services .section-header h2 {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-home .section-services .section-tag {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-home .companies,
@@ -136,7 +136,7 @@ body:has(.page-home) {
 
 .page-home .section-tag {
   display: inline-block;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
   font-size: 0.6875rem;
   letter-spacing: 0.14em;
@@ -145,7 +145,7 @@ body:has(.page-home) {
 }
 
 .page-home .section-header h2 {
-  color: #0f172a;
+  color: #061a44;
   font-weight: 500;
   font-size: clamp(1.625rem, 2.8vw, 2.125rem);
   line-height: 1.2;
@@ -211,7 +211,7 @@ body:has(.page-home) {
   bottom: 6%;
   height: 14%;
   border-radius: 50%;
-  background: rgba(15, 23, 42, 0.2);
+  background: rgba(6, 26, 68, 0.2);
   filter: blur(22px);
   z-index: 0;
   pointer-events: none;
@@ -263,7 +263,7 @@ body:has(.page-home) {
 }
 
 .page-home .eyebrow {
-  color: #1d4ed8;
+  color: #0650cc;
   letter-spacing: 0.16em;
   font-size: 0.6875rem;
   font-weight: 700;
@@ -272,7 +272,7 @@ body:has(.page-home) {
 }
 
 .page-home .hero h1 {
-  color: #0b1220;
+  color: #04122f;
   font-weight: 500;
   font-size: clamp(2.125rem, 3.8vw, 3.35rem);
   line-height: 1.08;
@@ -282,11 +282,11 @@ body:has(.page-home) {
 
 .page-home .hero h1 .gradient-text {
   font-weight: 600;
-  color: #1d4ed8;
+  color: #0650cc;
 }
 
 .page-home .gradient-text {
-  color: #2563eb;
+  color: #0a63f0;
   background: none;
   -webkit-text-fill-color: unset;
 }
@@ -308,23 +308,23 @@ body:has(.page-home) {
 }
 
 .page-home .btn-primary {
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
   border-radius: 8px;
   padding: 0.875rem 1.5rem;
   font-size: 0.9375rem;
   font-weight: 600;
-  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+  box-shadow: 0 8px 20px rgba(10, 99, 240, 0.28);
 }
 
 .page-home .btn-primary:hover {
-  background: #1d4ed8;
+  background: #0650cc;
 }
 
 .page-home .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
   border-radius: 8px;
   padding: 0.875rem 1.5rem;
   font-size: 0.9375rem;
@@ -333,8 +333,8 @@ body:has(.page-home) {
 
 .page-home .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 .page-home .hero-visual,
@@ -350,10 +350,10 @@ body:has(.page-home) {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   margin: 0;
   padding: 0.35rem 0.25rem;
-  background: #0b1220;
+  background: #04122f;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 16px;
-  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 16px 36px rgba(6, 26, 68, 0.14);
 }
 
 .page-home .hero-stat-item {
@@ -384,7 +384,7 @@ body:has(.page-home) {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(37, 99, 235, 0.16);
+  background: rgba(10, 99, 240, 0.16);
   color: #bfdbfe;
 }
 
@@ -431,13 +431,13 @@ body:has(.page-home) {
   border-radius: 12px;
   padding: 1.375rem 1.25rem;
   height: 100%;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 2px rgba(6, 26, 68, 0.04);
   transition: box-shadow 0.2s, border-color 0.2s;
 }
 
 .page-home .trust-card:hover {
   border-color: #bfdbfe;
-  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 10px 28px rgba(10, 99, 240, 0.08);
 }
 
 .page-home .trust-card .card-icon {
@@ -445,7 +445,7 @@ body:has(.page-home) {
   height: 42px;
   border-radius: 10px;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -460,7 +460,7 @@ body:has(.page-home) {
 .page-home .trust-card h3 {
   font-size: 0.9375rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.45rem;
 }
 
@@ -488,12 +488,12 @@ body:has(.page-home) {
   flex-direction: column;
   height: 100%;
   color: inherit;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.05);
   transition: box-shadow 0.2s, transform 0.2s;
 }
 
 .page-home .company-card:hover {
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.1);
+  box-shadow: 0 16px 40px rgba(6, 26, 68, 0.1);
   transform: translateY(-3px);
 }
 
@@ -518,7 +518,7 @@ body:has(.page-home) {
 .page-home .company-card-body h3 {
   font-size: 1.0625rem;
   font-weight: 500;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.5rem;
 }
 
@@ -548,7 +548,7 @@ body:has(.page-home) {
   content: "✓";
   position: absolute;
   left: 0;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
 }
 
@@ -558,12 +558,12 @@ body:has(.page-home) {
   gap: 0.25rem;
   font-size: 0.8125rem;
   font-weight: 600;
-  color: #2563eb;
+  color: #0a63f0;
   margin-top: auto;
 }
 
 .page-home .company-link:hover {
-  color: #1d4ed8;
+  color: #0650cc;
 }
 
 .page-home .company-card-link-hint,
@@ -585,7 +585,7 @@ body:has(.page-home) {
   border-radius: 14px;
   padding: 1.5rem 1.25rem 1.375rem;
   height: 100%;
-  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 18px rgba(6, 26, 68, 0.08);
   text-align: left;
 }
 
@@ -606,7 +606,7 @@ body:has(.page-home) {
 }
 
 .page-home .service-card--flip:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid #0a63f0;
   outline-offset: 4px;
   border-radius: 16px;
 }
@@ -633,7 +633,7 @@ body:has(.page-home) {
   background: #fff;
   border: 1px solid #e8edf3;
   border-radius: 14px;
-  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 18px rgba(6, 26, 68, 0.08);
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   overflow: hidden;
@@ -650,14 +650,14 @@ body:has(.page-home) {
 
 .page-home .service-card--flip:hover .service-card__face,
 .page-home .service-card--flip:focus-visible .service-card__face {
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+  box-shadow: 0 18px 40px rgba(6, 26, 68, 0.12);
 }
 
 .page-home .service-card__hint {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.75rem;
   font-weight: 600;
 }
@@ -683,7 +683,7 @@ body:has(.page-home) {
 
 .page-home .service-card__link {
   margin-top: 0;
-  color: #1d4ed8;
+  color: #0650cc;
   font-size: 0.8125rem;
   font-weight: 600;
   line-height: 1.4;
@@ -709,7 +709,7 @@ body:has(.page-home) {
 
 .page-home .service-card__kicker {
   margin: 0 0 0.85rem;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -722,7 +722,7 @@ body:has(.page-home) {
     background: #fff;
     border: 1px solid #e8edf3;
     border-radius: 14px;
-    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 4px 18px rgba(6, 26, 68, 0.08);
     perspective: none;
   }
 
@@ -790,7 +790,7 @@ body:has(.page-home) {
 }
 
 .page-home .service-icon--billing {
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  background: linear-gradient(135deg, #0a63f0, #0650cc);
 }
 
 .page-home .service-icon--erp {
@@ -810,13 +810,13 @@ body:has(.page-home) {
 }
 
 .page-home .service-icon--ai {
-  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  background: linear-gradient(135deg, #0a9de6, #0284c7);
 }
 
 .page-home .service-card h3 {
   font-size: 0.9375rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   line-height: 1.35;
   margin-bottom: 0.625rem;
 }
@@ -846,7 +846,7 @@ body:has(.page-home) {
   content: "✓";
   position: absolute;
   left: 0;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
 }
 
@@ -886,7 +886,7 @@ body:has(.page-home) {
   border: 1px solid #e2e8f0;
   border-radius: 14px;
   padding: 1.5rem 1.375rem 1.375rem;
-  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 8px 28px rgba(6, 26, 68, 0.06);
   display: flex;
   flex-direction: column;
   min-height: 280px;
@@ -936,7 +936,7 @@ body:has(.page-home) {
   padding: 0;
   border-radius: 50%;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.75rem;
   font-weight: 700;
   line-height: 1;
@@ -948,7 +948,7 @@ body:has(.page-home) {
 
 .page-home .testimonial-person strong {
   display: block;
-  color: #0f172a;
+  color: #061a44;
   font-size: 0.875rem;
   font-weight: 700;
 }
@@ -963,7 +963,7 @@ body:has(.page-home) {
 }
 
 .page-home .testimonial-person em {
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 600;
   margin-top: 0.1rem;
 }
@@ -1007,7 +1007,7 @@ body:has(.page-home) {
   height: 50px;
   border-radius: 12px;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1062,7 +1062,7 @@ body:has(.page-home) {
   border: 1px solid #e2e8f0;
   border-radius: 10px;
   box-shadow: none;
-  color: #0f172a;
+  color: #061a44;
   text-align: center;
   transition: border-color 0.2s, background-color 0.2s;
 }
@@ -1081,7 +1081,7 @@ body:has(.page-home) {
   margin: 0 auto;
   border-radius: 8px;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1124,7 +1124,7 @@ body:has(.page-home) {
 }
 
 .page-home .why-content h2 {
-  color: #0f172a;
+  color: #061a44;
   /* font-weight: 400; */
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   line-height: 1.2;
@@ -1156,7 +1156,7 @@ body:has(.page-home) {
 .page-home .why-list .check {
   flex-shrink: 0;
   margin-top: 0.1rem;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
 }
 
@@ -1165,7 +1165,7 @@ body:has(.page-home) {
   border: 1px solid #e2e8f0;
   border-radius: 14px;
   padding: 1.625rem 1.5rem;
-  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 8px 30px rgba(6, 26, 68, 0.06);
 }
 
 .page-home .metric-row {
@@ -1189,7 +1189,7 @@ body:has(.page-home) {
 }
 
 .page-home .metric-row-header strong {
-  color: #0f172a;
+  color: #061a44;
   font-weight: 700;
 }
 
@@ -1202,7 +1202,7 @@ body:has(.page-home) {
 
 .page-home .metric-bar-fill {
   height: 100%;
-  background: #3b7fd9; /* var(--home-blue) */
+  background: #2f86f6; /* var(--home-blue) */
   border-radius: 999px;
 }
 
@@ -1301,7 +1301,7 @@ body:has(.page-home) {
   width: 100%;
   background: #f8fafc !important;
   border: 1px solid #e2e8f0 !important;
-  color: #0f172a !important;
+  color: #061a44 !important;
   border-radius: 8px !important;
   padding: 0.8125rem 0.9375rem !important;
   font-size: 0.9375rem !important;
@@ -1327,8 +1327,8 @@ body:has(.page-home) {
 .page-home .contact-form textarea:focus {
   outline: none;
   background: #ffffff !important;
-  border-color: #2563eb !important;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12) !important;
+  border-color: #0a63f0 !important;
+  box-shadow: 0 0 0 3px rgba(10, 99, 240, 0.12) !important;
 }
 
 .page-home .form-row--half {

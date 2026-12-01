@@ -1,0 +1,2038 @@
+/* Agency template layout in Shribi's logo colours — home, about, services and contact pages */
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv {
+  --hv-y: clamp(4.5rem, 8vw, 6.5rem);
+  color: var(--ink);
+  background: #fff;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv h1,
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv h2,
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv h3 {
+  color: var(--ink);
+  letter-spacing: -0.025em;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-section {
+  position: relative;
+  padding: var(--hv-y) 0;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-head {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-head p:not(.eyebrow) {
+  margin-top: 0.85rem;
+  max-width: 40rem;
+  color: var(--ink-muted);
+  font-size: 1.02rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-head--center {
+  text-align: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-head--center p:not(.eyebrow) {
+  margin-inline: auto;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-head--split {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--sky-soft);
+  color: var(--brand);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-text-link {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 6px;
+  transition: color var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-text-link:hover {
+  color: var(--brand);
+}
+
+/* ---------- Hero ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero {
+  position: relative;
+  padding: calc(var(--header-h) + clamp(2.5rem, 5vw, 4rem)) 0 clamp(3rem, 6vw, 5rem);
+  background:
+    radial-gradient(circle at 1px 1px, rgba(6, 26, 68, 0.12) 1px, transparent 0) 0 0 / 22px 22px,
+    linear-gradient(180deg, var(--surface-soft), #eef3fb);
+  overflow: hidden;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--surface-soft) 0%, rgba(243, 246, 251, 0.92) 45%, rgba(243, 246, 251, 0.6) 100%);
+  pointer-events: none;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero h1 {
+  font-size: clamp(2.2rem, 4.4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-accent {
+  color: var(--brand);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-lead {
+  max-width: 34rem;
+  color: var(--ink-muted);
+  font-size: 1.06rem;
+  line-height: 1.7;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.75rem;
+  margin-top: 2rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  margin-top: 2rem;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero-checks li,
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-checks li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero-checks li::before,
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-checks li::before {
+  content: '';
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 12px no-repeat,
+    var(--brand);
+}
+
+/* Collage */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-collage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+  height: clamp(360px, 38vw, 470px);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #dfe8f5;
+  box-shadow: 0 18px 40px rgba(6, 26, 68, 0.12);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile img {
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile:hover img {
+  transform: scale(1.04);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile--a {
+  grid-row: 1 / span 2;
+  margin: 12% 0;
+  border-radius: 28px 28px 90px 28px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile--a img {
+  object-position: 38% center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile--b {
+  border-radius: 90px 28px 28px 28px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile--b img {
+  object-position: 70% center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-tile--c img {
+  object-position: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-dots {
+  position: absolute;
+  width: 120px;
+  height: 70px;
+  background: radial-gradient(circle, var(--brand) 2.2px, transparent 2.6px) 0 0 / 16px 16px;
+  opacity: 0.35;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-dots--top {
+  top: -30px;
+  left: 18%;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-sparkle {
+  position: absolute;
+  fill: var(--sky);
+  pointer-events: none;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-sparkle--lg {
+  right: -6px;
+  bottom: 6%;
+  width: 42px;
+  height: 42px;
+  animation: hv-twinkle 3s ease-in-out infinite;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-sparkle--sm {
+  right: 40px;
+  bottom: 1%;
+  width: 20px;
+  height: 20px;
+  fill: var(--brand);
+  animation: hv-twinkle 3s ease-in-out 1.2s infinite;
+}
+
+@keyframes hv-twinkle {
+  0%, 100% { transform: scale(1) rotate(0); opacity: 1; }
+  50% { transform: scale(0.75) rotate(20deg); opacity: 0.7; }
+}
+
+/* Hire-us badge */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 50%;
+  width: 116px;
+  height: 116px;
+  margin: -58px 0 0 -58px;
+  border-radius: 50%;
+  background: var(--navy);
+  box-shadow: 0 0 0 7px #fff, 0 16px 36px rgba(6, 26, 68, 0.3);
+  transition: transform var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge:hover {
+  transform: scale(1.05);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: hv-spin 14s linear infinite;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge-ring text {
+  fill: #fff;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge-core {
+  position: absolute;
+  inset: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sky);
+  color: var(--navy);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge-core svg {
+  width: 22px;
+  height: 22px;
+  transform: rotate(-45deg);
+}
+
+@keyframes hv-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Marquee ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-marquee {
+  overflow: hidden;
+  background: var(--navy);
+  color: #fff;
+  padding: 1.15rem 0;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: hv-marquee 38s linear infinite;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-marquee span {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.25rem;
+  padding-right: 2.25rem;
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-marquee-star {
+  width: 22px;
+  height: 22px;
+  fill: var(--sky-bright);
+}
+
+@keyframes hv-marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* ---------- About ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-about-media {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  grid-template-rows: auto auto;
+  gap: 14px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-photo {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #dfe8f5;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-photo img {
+  object-fit: cover;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-photo--top {
+  grid-column: 1;
+  aspect-ratio: 4 / 3;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-photo--top img {
+  object-position: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-photo--bottom {
+  grid-column: 1 / span 2;
+  aspect-ratio: 16 / 7;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-about-media .hv-badge {
+  left: auto;
+  top: auto;
+  right: 10%;
+  bottom: auto;
+  margin: 0;
+  transform: translateY(0);
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  align-self: center;
+  justify-self: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-about-copy > p {
+  color: var(--ink-muted);
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metrics-panel {
+  margin: 1.75rem 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-row {
+  margin-bottom: 1.35rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-row-header {
+  font-size: 0.92rem;
+  margin-bottom: 0.55rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-row-header span:first-child {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-row-header strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-bar {
+  height: 6px;
+  overflow: visible;
+  background: #e8eef8;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-bar-fill {
+  position: relative;
+  background: var(--navy);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .metric-bar-fill::after {
+  content: '';
+  position: absolute;
+  right: -9px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  margin-top: -9px;
+  border-radius: 50%;
+  background: #fff;
+  border: 4px solid var(--sky);
+  box-shadow: 0 2px 6px rgba(6, 26, 68, 0.2);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem 1.25rem;
+  margin-bottom: 2rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-stats {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stats-bar {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stat-item {
+  justify-content: flex-start;
+  gap: 1rem;
+  padding: 0.5rem 1.25rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stat-item:not(:last-child)::after {
+  top: 10%;
+  bottom: 10%;
+  width: 2px;
+  background: var(--line);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--sky-soft);
+  color: var(--brand);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stat-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stat-item strong {
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stat-item span {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+/* ---------- Services (navy) ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-services {
+  background: var(--navy);
+  color: #fff;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-services::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 26px;
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0 7px, transparent 7px 14px);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-services h2 {
+  color: #fff;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-services .hv-head p:not(.eyebrow) {
+  color: #b9c8e8;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-pill-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  font-weight: 600;
+  transition: background var(--transition), color var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-pill-light svg {
+  width: 18px;
+  height: 18px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-pill-light:hover {
+  background: var(--sky);
+  color: var(--navy);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-grid > div {
+  display: flex;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 10px;
+  border-radius: 24px;
+  background: var(--navy-2);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transition: transform var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.3);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-media {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--navy-deep);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-media img {
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.6s ease;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service:hover .hv-service-media img {
+  transform: scale(1.05);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.25rem 0.85rem 0.85rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-services .hv-service h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service p {
+  color: #b9c8e8;
+  font-size: 0.93rem;
+  line-height: 1.65;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1.1rem 0 1.25rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service li {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #dbe6ff;
+  font-size: 0.78rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  color: var(--sky-bright);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-link svg {
+  width: 17px;
+  height: 17px;
+  transition: transform var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service:hover .hv-service-link svg {
+  transform: translateX(4px);
+}
+
+/* Highlighted card, like the template's accent card */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service--featured {
+  background: linear-gradient(160deg, var(--sky-bright), var(--brand));
+  border-color: transparent;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-services .hv-service--featured h3,
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service--featured .hv-service-link {
+  color: #fff;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service--featured p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service--featured li {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+/* ---------- Why clients trust us ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust {
+  background: var(--surface-soft);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-media {
+  position: relative;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-media .hv-photo {
+  aspect-ratio: 4 / 4.4;
+  border-radius: 28px 28px 120px 28px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-media .hv-photo img {
+  object-position: center;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-note {
+  position: absolute;
+  left: -14px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem 1.25rem;
+  border-radius: 18px;
+  background: var(--navy);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(6, 26, 68, 0.25);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-note strong {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--sky-bright);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-note span {
+  max-width: 9rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #dbe6ff;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-cards > div {
+  display: flex;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-card {
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-card:hover {
+  transform: translateY(-4px);
+  border-color: transparent;
+  box-shadow: 0 18px 40px rgba(6, 26, 68, 0.1);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-card h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-card p {
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+/* ---------- Process ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-steps::before {
+  content: '';
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 34px;
+  border-top: 2px dashed #c9d6ec;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-step {
+  position: relative;
+  text-align: center;
+  padding: 0 0.5rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-step-num {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  box-shadow: 0 0 0 8px #fff, 0 0 0 9px #dce6f5;
+  transition: background var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-step:hover .hv-step-num {
+  background: var(--brand);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-step h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-step p {
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+/* ---------- Tech stack (existing component) ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .technologies {
+  background: var(--surface-soft);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .technologies h2 {
+  font-weight: 700;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .tech-item {
+  border-radius: 16px;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .tech-item:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+/* ---------- Products ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-grid > div {
+  display: flex;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(6, 26, 68, 0.12);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-media {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 11;
+  background: var(--navy-deep);
+  overflow: hidden;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-media img {
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.6s ease;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-card:hover .hv-work-media img {
+  transform: scale(1.04);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-body h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.55rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-body p {
+  color: var(--ink-muted);
+  font-size: 0.93rem;
+  line-height: 1.65;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-body ul {
+  margin: 1rem 0 1.25rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-body li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-body li::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sky);
+  box-shadow: 0 0 0 3px var(--sky-soft);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-link {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-card:hover .hv-work-link {
+  background: var(--brand);
+}
+
+/* ---------- Testimonials (existing slider) ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hv-testimonials {
+  background: var(--surface-soft);
+  padding: var(--hv-y) 0;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hv-testimonials::before {
+  display: none;
+}
+
+/* ---------- Industries ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry-grid > div {
+  display: flex;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 1.1rem 1.25rem;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: #fff;
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry:hover {
+  transform: translateY(-3px);
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry:hover h3 {
+  color: #fff;
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry:hover .hv-icon {
+  background: var(--sky);
+  color: var(--navy);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* ---------- Contact (existing form, navy band) ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hv-contact {
+  background: var(--navy);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hv-contact::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 26px;
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0 7px, transparent 7px 14px);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hv-contact h2 {
+  color: #fff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-grid,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2.5rem;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-steps::before {
+    display: none;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-hero-grid,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-about-grid,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-collage {
+    height: 380px;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-head--split {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-note {
+    left: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-service-grid,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-work-grid,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-trust-cards,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-checks {
+    grid-template-columns: 1fr;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-steps {
+    grid-template-columns: 1fr;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-industry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-collage {
+    height: 300px;
+    gap: 10px;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge {
+    width: 92px;
+    height: 92px;
+    margin: -46px 0 0 -46px;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge-core {
+    inset: 26px;
+  }
+
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .hero-stats-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-marquee-track,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-badge-ring,
+  :is(.page-home, .page-about, .page-contact, .page-services-hub) .hv-sparkle {
+    animation: none;
+  }
+}
+
+/* ---------- Overrides for older home rules ---------- */
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .btn-primary {
+  background: var(--navy);
+  border-radius: 999px;
+  padding: 0.95rem 1.85rem;
+  font-weight: 600;
+  box-shadow: 0 10px 24px rgba(6, 26, 68, 0.18);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .btn-primary:hover {
+  background: var(--brand);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .eyebrow {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+:is(.page-home, .page-about, .page-contact, .page-services-hub) .hv .eyebrow--light {
+  color: #dbe6ff;
+}
+
+/* ======================================================================
+   Inner pages (about, services, contact)
+   ====================================================================== */
+:is(.page-about, .page-contact, .page-services-hub) .hv {
+  --hv-y: clamp(4.5rem, 8vw, 6.5rem);
+  color: var(--ink);
+  background: #fff;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv h1,
+:is(.page-about, .page-contact, .page-services-hub) .hv h2,
+:is(.page-about, .page-contact, .page-services-hub) .hv h3 {
+  color: var(--ink);
+  letter-spacing: -0.025em;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv .btn-primary {
+  background: var(--navy);
+  border-radius: 999px;
+  padding: 0.95rem 1.85rem;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(6, 26, 68, 0.18);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv .btn-primary:hover {
+  background: var(--brand);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv .eyebrow {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv .eyebrow--light {
+  color: #dbe6ff;
+}
+
+/* ---------- Page banner ---------- */
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner h1 {
+  font-size: clamp(2.2rem, 4.2vw, 3.3rem);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-crumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1.4rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-crumbs a:hover {
+  color: var(--brand);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-crumbs [aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-media {
+  position: relative;
+  height: clamp(340px, 34vw, 430px);
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-tile {
+  position: absolute;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-tile img {
+  object-fit: cover;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-tile--main {
+  inset: 0 0 12% 18%;
+  border-radius: 28px 28px 110px 28px;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-tile--side {
+  left: 0;
+  bottom: 0;
+  width: 42%;
+  height: 46%;
+  border: 6px solid #fff;
+  border-radius: 90px 24px 24px 24px;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-media .hv-badge {
+  left: auto;
+  top: auto;
+  right: -10px;
+  bottom: 2%;
+  margin: 0;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-media .hv-sparkle--lg {
+  right: auto;
+  left: 8%;
+  bottom: auto;
+  top: 6%;
+}
+
+:is(.page-about, .page-contact, .page-services-hub) .hv-banner-media .hv-sparkle--sm {
+  right: auto;
+  left: 14%;
+  bottom: auto;
+  top: 18%;
+}
+
+/* ---------- About: years tag, vision & mission, founder, team ---------- */
+:is(.page-about) .hv-about-media {
+  grid-template-columns: 1fr 0.8fr;
+}
+
+:is(.page-about) .hv-years {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  width: 150px;
+  height: 150px;
+  padding: 1rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 0 0 8px var(--sky-soft);
+}
+
+:is(.page-about) .hv-years strong {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--sky-bright);
+}
+
+:is(.page-about) .hv-years span {
+  font-size: 0.78rem;
+  line-height: 1.3;
+  color: #dbe6ff;
+}
+
+:is(.page-about) .hv-about-copy > p + p {
+  margin-top: 1rem;
+}
+
+:is(.page-about) .hv-about-copy .hv-checks {
+  margin-top: 1.75rem;
+}
+
+:is(.page-about) .hv-vm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+:is(.page-about) .hv-vm-grid > div {
+  display: flex;
+}
+
+:is(.page-about) .hv-vm-card {
+  width: 100%;
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+  border-radius: 24px;
+  background: var(--navy-2);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+:is(.page-about) .hv-vm-card .hv-icon {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--sky-bright);
+}
+
+:is(.page-about) .hv-vm-label {
+  margin: 1.25rem 0 0.4rem;
+  color: var(--sky-bright);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+:is(.page-about) .hv .hv-vm-card h3 {
+  color: #fff;
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+:is(.page-about) .hv-vm-card p:not(.hv-vm-label) {
+  color: #b9c8e8;
+  line-height: 1.75;
+}
+
+:is(.page-about) .hv-vm-card--featured {
+  background: linear-gradient(160deg, var(--sky-bright), var(--brand));
+  border-color: transparent;
+}
+
+:is(.page-about) .hv-vm-card--featured .hv-icon {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+:is(.page-about) .hv-vm-card--featured .hv-vm-label {
+  color: #fff;
+}
+
+:is(.page-about) .hv-vm-card--featured p:not(.hv-vm-label) {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+:is(.page-about) .hv-founder-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+:is(.page-about) .hv-founder-media {
+  position: relative;
+}
+
+:is(.page-about) .hv-founder-photo {
+  aspect-ratio: 4 / 4.6;
+  border-radius: 28px 28px 120px 28px;
+  background: linear-gradient(160deg, var(--sky-soft), #dbe7fb);
+}
+
+:is(.page-about) .hv-founder-photo img {
+  object-position: center top;
+}
+
+:is(.page-about) .hv-founder-tag {
+  position: absolute;
+  right: -14px;
+  bottom: 30px;
+  display: grid;
+  padding: 1rem 1.35rem;
+  border-radius: 18px;
+  background: var(--navy);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(6, 26, 68, 0.25);
+}
+
+:is(.page-about) .hv-founder-tag strong {
+  font-size: 1.05rem;
+}
+
+:is(.page-about) .hv-founder-tag span {
+  font-size: 0.82rem;
+  color: var(--sky-bright);
+}
+
+:is(.page-about) .hv-founder-role {
+  margin: -0.35rem 0 1.25rem;
+  color: var(--brand);
+  font-weight: 600;
+}
+
+:is(.page-about) .hv-founder-copy > p:not(.eyebrow):not(.hv-founder-role) {
+  color: var(--ink-muted);
+  line-height: 1.75;
+  margin-bottom: 0.9rem;
+}
+
+:is(.page-about) .hv-expertise {
+  margin-top: 1.75rem;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+}
+
+:is(.page-about) .hv-expertise-title {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+:is(.page-about) .hv-expertise ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1.25rem;
+}
+
+:is(.page-about) .hv-expertise li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+}
+
+:is(.page-about) .hv-expertise svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--brand);
+}
+
+:is(.page-about) .hv-team {
+  background: var(--surface-soft);
+}
+
+:is(.page-about) .hv-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+:is(.page-about) .hv-team-grid > div {
+  display: flex;
+}
+
+:is(.page-about) .hv-team-card {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+:is(.page-about) .hv-team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(6, 26, 68, 0.12);
+}
+
+:is(.page-about) .hv-team-photo {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 1;
+  background: linear-gradient(160deg, var(--sky-soft), #dbe7fb);
+}
+
+:is(.page-about) .hv-team-photo img {
+  object-fit: cover;
+  object-position: center top;
+}
+
+:is(.page-about) .hv-team-photo--placeholder img {
+  object-fit: contain;
+  padding: 18%;
+}
+
+:is(.page-about) .hv-team-body {
+  padding: 1.35rem 1.4rem 1.5rem;
+}
+
+:is(.page-about) .hv-team-body h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+:is(.page-about) .hv-team-role {
+  margin: 0.2rem 0 0.65rem;
+  color: var(--brand);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+:is(.page-about) .hv-team-body p:not(.hv-team-role) {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ---------- Services: alternating rows, dark list, links ---------- */
+:is(.page-services-hub) .hv-row-list {
+  display: grid;
+  gap: clamp(3rem, 7vw, 5.5rem);
+}
+
+:is(.page-services-hub) .hv-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+:is(.page-services-hub) .hv-row--flip .hv-row-media {
+  order: 2;
+}
+
+:is(.page-services-hub) .hv-row-media {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  border-radius: 28px 28px 110px 28px;
+  background: var(--navy-deep);
+  box-shadow: 0 24px 48px rgba(6, 26, 68, 0.12);
+}
+
+:is(.page-services-hub) .hv-row--flip .hv-row-media {
+  border-radius: 28px 28px 28px 110px;
+}
+
+:is(.page-services-hub) .hv-row-media img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+:is(.page-services-hub) .hv-row-num {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.9);
+}
+
+:is(.page-services-hub) .hv .hv-row-copy h3 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+
+:is(.page-services-hub) .hv-row-copy > p {
+  color: var(--ink-muted);
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+:is(.page-services-hub) .hv-row-copy .hv-checks {
+  margin: 1.5rem 0 2rem;
+}
+
+:is(.page-services-hub, .page-about, .page-contact) .hv-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+:is(.page-services-hub) .hv-split-media .hv-photo {
+  aspect-ratio: 4 / 4.4;
+  border-radius: 28px 28px 28px 120px;
+}
+
+:is(.page-services-hub) .hv-dark-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+:is(.page-services-hub) .hv-dark-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.2rem 1.3rem;
+  border-radius: 18px;
+  background: var(--navy-2);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background var(--transition);
+}
+
+:is(.page-services-hub) .hv-dark-item:hover {
+  background: linear-gradient(160deg, var(--sky-bright), var(--brand));
+}
+
+:is(.page-services-hub) .hv-dark-item .hv-icon {
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--sky-bright);
+}
+
+:is(.page-services-hub) .hv-dark-item:hover .hv-icon {
+  color: #fff;
+}
+
+:is(.page-services-hub) .hv .hv-dark-item h3 {
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+:is(.page-services-hub) .hv-dark-item p {
+  color: #b9c8e8;
+  font-size: 0.92rem;
+}
+
+:is(.page-services-hub) .hv-dark-item:hover p {
+  color: #fff;
+}
+
+:is(.page-services-hub) .hv-industries--soft {
+  background: var(--surface-soft);
+}
+
+:is(.page-services-hub) .hv-link-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  list-style: none;
+}
+
+:is(.page-services-hub) .hv-link-grid a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #fff;
+  font-weight: 600;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+:is(.page-services-hub) .hv-link-grid svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--brand);
+}
+
+:is(.page-services-hub) .hv-link-grid a:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+:is(.page-services-hub) .hv-link-grid a:hover svg {
+  color: var(--sky-bright);
+}
+
+/* ---------- Contact ---------- */
+:is(.page-contact) .hv-contact-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+:is(.page-contact) .hv-contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem 1.35rem;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  transition: transform var(--transition), background var(--transition), border-color var(--transition);
+}
+
+:is(.page-contact) a.hv-contact-card:hover {
+  transform: translateY(-4px);
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+:is(.page-contact) a.hv-contact-card:hover .hv-icon {
+  background: var(--sky);
+  color: var(--navy);
+}
+
+:is(.page-contact) .hv-contact-card .hv-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+:is(.page-contact) .hv-contact-card-copy {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+:is(.page-contact) .hv-contact-card-label {
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+:is(.page-contact) .hv-contact-card-value {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+:is(.page-contact) a.hv-contact-card:hover .hv-contact-card-label {
+  color: #b9c8e8;
+}
+
+:is(.page-contact) a.hv-contact-card:hover .hv-contact-card-value {
+  color: #fff;
+}
+
+:is(.page-contact) .hv-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+:is(.page-contact) .hv-form-photo {
+  aspect-ratio: 16 / 10;
+  margin-bottom: 2rem;
+  border-radius: 24px 24px 90px 24px;
+}
+
+:is(.page-contact) .hv .hv-form-aside h2 {
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+:is(.page-contact) .hv-next {
+  display: grid;
+  gap: 1.1rem;
+  list-style: none;
+}
+
+:is(.page-contact) .hv-next li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+:is(.page-contact) .hv-next li > span {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--sky);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+:is(.page-contact) .hv .hv-next h3 {
+  color: #fff;
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+:is(.page-contact) .hv-next p {
+  color: #b9c8e8;
+  font-size: 0.92rem;
+}
+
+:is(.page-contact) .hv-form-panel {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+:is(.page-contact) .hv-form-panel h2 {
+  font-size: 1.6rem;
+}
+
+:is(.page-contact) .hv-form-panel .btn-primary {
+  width: 100%;
+}
+
+:is(.page-contact) .hv-office-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+:is(.page-contact) .hv-office-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: 24px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+}
+
+:is(.page-contact) .hv-office-card h3 {
+  margin: 1.25rem 0 0.6rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+:is(.page-contact) .hv-office-card p {
+  color: var(--ink-muted);
+  line-height: 1.7;
+}
+
+:is(.page-contact) .hv-office-meta {
+  margin: 0.75rem 0 1.75rem;
+  font-weight: 500;
+}
+
+:is(.page-contact) .hv-office-card .btn {
+  margin-top: auto;
+}
+
+:is(.page-contact) .hv-office-map {
+  min-height: 360px;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+}
+
+:is(.page-contact) .hv-office-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+}
+
+/* ---------- CTA band ---------- */
+:is(.page-about, .page-contact, .page-services-hub) .hv-cta-section {
+  padding-top: 0;
+}
+
+:is(.page-about, .page-services-hub) .hv-cta {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+  overflow: hidden;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  border-radius: 28px;
+  background: var(--navy);
+  isolation: isolate;
+}
+
+:is(.page-about, .page-services-hub) .hv-cta::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(100deg, rgba(6, 26, 68, 0.97) 35%, rgba(6, 26, 68, 0.72));
+}
+
+:is(.page-about, .page-services-hub) .hv-cta .hv-cta-bg {
+  z-index: -2;
+  object-fit: cover;
+}
+
+:is(.page-about, .page-services-hub) .hv .hv-cta h2 {
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+
+:is(.page-about, .page-services-hub) .hv-cta-copy p:not(.eyebrow) {
+  max-width: 40rem;
+  color: #dbe6ff;
+  line-height: 1.7;
+}
+
+:is(.page-about, .page-services-hub) .hv-cta-actions {
+  display: grid;
+  justify-items: start;
+  gap: 0.85rem;
+}
+
+:is(.page-about, .page-services-hub) .hv-cta-link {
+  color: #dbe6ff;
+  font-weight: 500;
+}
+
+:is(.page-about, .page-services-hub) .hv-cta-link:hover {
+  color: var(--sky-bright);
+}
+
+/* ---------- Responsive (inner pages) ---------- */
+@media (max-width: 1024px) {
+  :is(.page-about) .hv-team-grid,
+  :is(.page-contact) .hv-contact-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  :is(.page-services-hub) .hv-link-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  :is(.page-about) .hv-vm-grid,
+  :is(.page-about) .hv-founder-grid,
+  :is(.page-services-hub) .hv-row,
+  :is(.page-services-hub, .page-about, .page-contact) .hv-split,
+  :is(.page-contact) .hv-form-grid,
+  :is(.page-contact) .hv-office-grid,
+  :is(.page-about, .page-services-hub) .hv-cta {
+    grid-template-columns: 1fr;
+  }
+
+  :is(.page-services-hub) .hv-row--flip .hv-row-media {
+    order: 0;
+  }
+
+  :is(.page-about, .page-contact, .page-services-hub) .hv-banner-media {
+    height: 340px;
+  }
+
+  :is(.page-about) .hv-founder-tag {
+    right: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  :is(.page-about) .hv-team-grid,
+  :is(.page-about) .hv-expertise ul,
+  :is(.page-contact) .hv-contact-cards,
+  :is(.page-services-hub) .hv-link-grid {
+    grid-template-columns: 1fr;
+  }
+
+  :is(.page-about) .hv-years {
+    width: 120px;
+    height: 120px;
+  }
+
+  :is(.page-about, .page-contact, .page-services-hub) .hv-banner-media {
+    height: 280px;
+  }
+}
+
+/* Headings on navy sections stay white (the generic inner-page heading colour must not win) */
+:is(.page-about, .page-contact, .page-services-hub) .hv .hv-services h2 {
+  color: #fff;
+}
+
+/* Stats row outside the home page (home.css only styles it on the home page) */
+:is(.page-about) .hv .hero-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+:is(.page-about) .hv .hero-stat-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+:is(.page-about) .hv .hero-stat-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+}
+
+:is(.page-about) .hv .hero-stat-icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:is(.page-about) .hv .hero-stat-item strong,
+:is(.page-about) .hv .hero-stat-item span {
+  display: block;
+  line-height: 1.15;
+}
+
+:is(.page-about) .hv .hero-stat-item span {
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 640px) {
+  :is(.page-about) .hv .hero-stats-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1.25rem;
+  }
+
+  :is(.page-about) .hv .hero-stat-item {
+    padding: 0.25rem 0.5rem;
+    gap: 0.6rem;
+  }
+
+  :is(.page-about) .hv .hero-stat-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  :is(.page-about) .hv .hero-stat-item:nth-child(2)::after {
+    display: none;
+  }
+}
+
+/* Keep the banner badge inside the screen on phones */
+@media (max-width: 640px) {
+  :is(.page-about, .page-contact, .page-services-hub) .hv-banner-media .hv-badge {
+    right: 4px;
+  }
+}

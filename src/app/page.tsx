@@ -13,6 +13,7 @@ import {
 } from '@/lib/site'
 
 import '@/styles/home.css'
+import '@/styles/site-v2.css'
 
 const homeTitle = 'Custom Software Development Company in India | Shribi'
 const homeDescription =

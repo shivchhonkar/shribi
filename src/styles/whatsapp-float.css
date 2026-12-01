@@ -36,15 +36,15 @@
 }
 
 .call-float {
-  background: #2563eb;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.45);
+  background: #0a63f0;
+  box-shadow: 0 4px 14px rgba(10, 99, 240, 0.45);
 }
 
 .whatsapp-float {
   background: #25d366;
   box-shadow:
     0 4px 14px rgba(37, 211, 102, 0.45),
-    0 2px 6px rgba(15, 23, 42, 0.18);
+    0 2px 6px rgba(6, 26, 68, 0.18);
 }
 
 .call-float svg,
@@ -60,15 +60,15 @@
 }
 
 .call-float:hover {
-  background: #1d4ed8;
-  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.5);
+  background: #0650cc;
+  box-shadow: 0 8px 22px rgba(10, 99, 240, 0.5);
 }
 
 .whatsapp-float:hover {
   background: #20bd5a;
   box-shadow:
     0 8px 22px rgba(37, 211, 102, 0.5),
-    0 4px 10px rgba(15, 23, 42, 0.2);
+    0 4px 10px rgba(6, 26, 68, 0.2);
 }
 
 .call-float:focus-visible,

@@ -1,6 +1,9 @@
 import Image from 'next/image'
 import Link from 'next/link'
 
+import HeroStatsBar from '@/components/home/hero-stats-bar'
+import { Arrow, CtaBand, Eyebrow, PageBanner, unsplash } from '@/components/shared/v2'
+
 const founderImagePath = '/assets/Shiv chhonkar - founder of shribi.png'
 const teamPlaceholderImage = '/assets/no-image.png'
 
@@ -138,266 +141,263 @@ const expertiseItems = [
   },
 ]
 
+const partnershipCard = {
+  icon: (
+    <path d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 100 3m0-3a1.5 1.5 0 110 3m6-3v6a1.5 1.5 0 01-3 0v-6m3 0a1.5 1.5 0 100-3m0 3a1.5 1.5 0 110-3" />
+  ),
+  title: 'Long-term partnership',
+  text: 'We focus on building long-term relationships by providing continuous support, enhancements, and technology guidance.',
+  delay: 'reveal-delay-3',
+}
+
 export default function AboutPageContent() {
   return (
-    <>
-      <section className="about-hero about-hero--banner" id="about-hero">
-        <div className="about-hero-banner-bg" aria-hidden="true">
-          <Image
-            src="/assets/bannerImages/slider/hero-banner-about-us.webp"
-            alt=""
-            width={1400}
-            height={731}
-            priority
-            sizes="100vw"
-            decoding="async"
-          />
-        </div>
-        <div className="container about-hero-shell">
-          <div className="about-hero-grid">
-            <div className="about-hero-content">
-              {/* <p className="eyebrow">About Shribi</p> */}
-              <h1>
-                Innovative software for <span className="gradient-text">growing businesses</span>
-              </h1>
-              <p className="about-hero-lead">
-                Shribi Technologies is a software development company focused on delivering innovative,
-                scalable, and cost-effective digital solutions for businesses of all sizes.
-              </p>
-              <div className="about-hero-actions">
-                <Link href="/services/" className="btn btn-primary">
-                  Explore Services →
-                </Link>
-                <Link href="/contact/" className="btn btn-ghost">
-                  Talk to an Expert
-                </Link>
+    <div className="hv">
+      <PageBanner
+        id="about-hero"
+        crumb="About Us"
+        eyebrow="About Shribi"
+        title={
+          <>
+            Innovative software for <span className="hv-accent">growing businesses</span>
+          </>
+        }
+        lead="Shribi Technologies is a software development company focused on delivering innovative, scalable, and cost-effective digital solutions for businesses of all sizes."
+        actions={
+          <>
+            <Link href="/services/" className="btn btn-primary btn-arrow">
+              Explore Services <Arrow />
+            </Link>
+            <Link href="/contact/" className="hv-text-link">
+              Talk to an Expert
+            </Link>
+          </>
+        }
+        photos={[
+          { src: unsplash('1557804506-669a67965ba0', 900), alt: 'A team planning a project at a whiteboard', position: '60% center' },
+          { src: unsplash('1637589308599-3478cc55510d', 700), alt: 'A software developer working on his laptop', position: '45% center' },
+        ]}
+      />
+
+      {/* Who we are */}
+      <section className="hv-section hv-about" id="who-we-are">
+        <div className="container">
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Who We Are</Eyebrow>
+            <h2>Experienced leadership, fresh engineering talent</h2>
+          </div>
+          <div className="hv-about-grid">
+            <div className="hv-about-media reveal">
+              <figure className="hv-photo hv-photo--top">
+                <Image src={unsplash('1531498860502-7c67cf02f657', 800)} alt="Young engineers coding together" fill sizes="(max-width: 900px) 90vw, 480px" />
+              </figure>
+              <figure className="hv-photo hv-photo--bottom">
+                <Image src={unsplash('1559136555-9303baea8ebd', 1200)} alt="A bright, open software studio" fill sizes="(max-width: 900px) 90vw, 520px" />
+              </figure>
+              <div className="hv-years">
+                <strong>14+</strong>
+                <span>Years of leadership experience</span>
               </div>
             </div>
+            <div className="hv-about-copy reveal reveal-delay">
+              <p>
+                Shribi Technologies is a software development company focused on delivering innovative, scalable, and
+                cost-effective digital solutions for businesses of all sizes.
+              </p>
+              <p>
+                Shribi combines experienced leadership with young engineering talent from GLA University, enabling us
+                to deliver modern solutions with agility and efficiency.
+              </p>
+              <ul className="hv-checks">
+                <li>Experienced leadership</li>
+                <li>Young engineering talent</li>
+                <li>Cost-effective development</li>
+                <li>Long-term partnership</li>
+              </ul>
+              <Link href="/services/" className="btn btn-primary btn-arrow">
+                Our Services <Arrow />
+              </Link>
+            </div>
           </div>
-          {/* <div className="about-hero-stats reveal">
-            {kpiCards.map((card) => (
-              <div key={card.label} className="about-hero-stat">
-                <strong>{card.value}</strong>
-                <span>{card.label}</span>
-              </div>
-            ))}
-          </div> */}
+          <div className="hv-stats">
+            <HeroStatsBar />
+          </div>
         </div>
       </section>
 
-      {/* <section className="section section-light about-kpi-section">
+      {/* Vision & mission */}
+      <section className="hv-section hv-services hv-vm" id="vision-mission">
         <div className="container">
-          <div className="about-kpi-grid">
-            {kpiCards.map((card) => (
-              <article key={card.label} className={`about-kpi-card reveal ${card.delay}`.trim()}>
-                <div className="about-kpi-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    {card.icon}
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow light>Vision &amp; Mission</Eyebrow>
+            <h2>What drives us</h2>
+          </div>
+          <div className="hv-vm-grid">
+            <div className="reveal">
+              <article className="hv-vm-card">
+                <span className="hv-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+                    <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                   </svg>
-                </div>
-                <div>
-                  <strong>{card.value}</strong>
-                  <span>{card.label}</span>
-                  <small>{card.detail}</small>
-                </div>
+                </span>
+                <p className="hv-vm-label">Our Vision</p>
+                <h3>Trusted technology partner worldwide</h3>
+                <p>
+                  To become a trusted technology partner for businesses worldwide by delivering innovative software
+                  solutions that drive digital transformation and sustainable growth.
+                </p>
               </article>
-            ))}
-          </div>
-        </div>
-      </section> */}
-
-      <section className="section section-muted">
-        <div className="container">
-          <div className="about-vm-grid">
-            <article className="about-vm-card reveal">
-              <div className="about-vm-icon about-vm-icon--vision" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                  <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                  <path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                </svg>
-              </div>
-              <span className="section-tag">Our Vision</span>
-              <h2>Trusted technology partner worldwide</h2>
-              <p>
-                To become a trusted technology partner for businesses worldwide by delivering innovative
-                software solutions that drive digital transformation and sustainable growth.
-              </p>
-            </article>
-            <article className="about-vm-card reveal reveal-delay">
-              <div className="about-vm-icon about-vm-icon--mission" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                  <circle cx="12" cy="12" r="9" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="12" cy="12" r="1" />
-                </svg>
-              </div>
-              <span className="section-tag section-tag--green">Our Mission</span>
-              <h2>Empowering organizations with reliable software</h2>
-              <p>
-                To empower organizations with reliable, scalable, and affordable software solutions that
-                streamline operations, enhance customer experiences, and create measurable business value.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section className="section section-light">
-        <div className="container">
-          <div className="section-header reveal">
-            <span className="section-tag">Why Choose Shribi</span>
-            <h2>Experience meets innovation</h2>
-          </div>
-          <div className="about-why-grid">
-            {whyCards.map((card) => (
-              <article key={card.title} className={`about-why-card reveal ${card.delay}`.trim()}>
-                <div className="card-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    {card.icon}
+            </div>
+            <div className="reveal reveal-delay">
+              <article className="hv-vm-card hv-vm-card--featured">
+                <span className="hv-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+                    <circle cx="12" cy="12" r="9" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="12" cy="12" r="1" />
                   </svg>
-                </div>
-                <h3>{card.title}</h3>
-                <p>{card.text}</p>
+                </span>
+                <p className="hv-vm-label">Our Mission</p>
+                <h3>Empowering organizations with reliable software</h3>
+                <p>
+                  To empower organizations with reliable, scalable, and affordable software solutions that streamline
+                  operations, enhance customer experiences, and create measurable business value.
+                </p>
               </article>
-            ))}
+            </div>
           </div>
-          <article className="about-why-wide reveal">
-            <div className="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                <path d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 100 3m0-3a1.5 1.5 0 110 3m6-3v6a1.5 1.5 0 01-3 0v-6m3 0a1.5 1.5 0 100-3m0 3a1.5 1.5 0 110-3" />
-              </svg>
-            </div>
-            <div>
-              <h3>Long-term partnership</h3>
-              <p>
-                We focus on building long-term relationships by providing continuous support, enhancements,
-                and technology guidance.
-              </p>
-            </div>
-          </article>
         </div>
       </section>
-      <section className="section section-muted">
+
+      {/* Why choose Shribi */}
+      <section className="hv-section hv-trust" id="why-shribi">
+        <div className="container hv-trust-grid">
+          <div className="hv-trust-media reveal">
+            <figure className="hv-photo">
+              <Image src={unsplash('1532622785990-d2c36a76f5a6', 900)} alt="Two people mapping out a solution on a whiteboard" fill sizes="(max-width: 900px) 90vw, 480px" />
+            </figure>
+            <div className="hv-trust-note">
+              <strong>24/7</strong>
+              <span>Support availability for our clients</span>
+            </div>
+          </div>
+          <div>
+            <div className="hv-head reveal">
+              <Eyebrow>Why Choose Shribi</Eyebrow>
+              <h2>Experience meets innovation</h2>
+            </div>
+            <div className="hv-trust-cards">
+              {[...whyCards, partnershipCard].map((card) => (
+                <div key={card.title} className={`reveal ${card.delay}`.trim()}>
+                  <article className="hv-trust-card">
+                    <span className="hv-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+                        {card.icon}
+                      </svg>
+                    </span>
+                    <h3>{card.title}</h3>
+                    <p>{card.text}</p>
+                  </article>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Founder */}
+      <section className="hv-section hv-founder" id="founder">
+        <div className="container hv-founder-grid">
+          <div className="hv-founder-media reveal">
+            <figure className="hv-photo hv-founder-photo">
+              <Image src={founderImagePath} alt="Shivram Chhonkar, Founder of Shribi Technologies" fill sizes="(max-width: 900px) 90vw, 420px" />
+            </figure>
+            <div className="hv-founder-tag">
+              <strong>Shivram Chhonkar</strong>
+              <span>Founder, Shribi Technologies</span>
+            </div>
+          </div>
+          <div className="hv-founder-copy reveal reveal-delay">
+            <Eyebrow>Founder &amp; Leadership</Eyebrow>
+            <h2>Shivram Chhonkar</h2>
+            <p className="hv-founder-role">Founder, Shribi Technologies</p>
+            <p>
+              Shribi Technologies is led by Shivram Chhonkar, a software professional with more than 14 years of
+              experience in enterprise application development, product engineering, and digital transformation
+              initiatives.
+            </p>
+            <p>
+              Throughout his career, Shivram has contributed to the development and delivery of software solutions for
+              global organizations, including multinational companies such as R Systems International and Fareportal.
+            </p>
+            <p>
+              With a strong background in building scalable technology platforms and managing software delivery teams,
+              Shivram brings strategic direction, technical excellence, and a customer-focused approach to Shribi
+              Technologies.
+            </p>
+            <div className="hv-expertise">
+              <p className="hv-expertise-title">Areas of Expertise</p>
+              <ul>
+                {expertiseItems.map((item) => (
+                  <li key={item.label}>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                      {item.icon}
+                    </svg>
+                    {item.label}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Team */}
+      <section className="hv-section hv-team" id="team">
         <div className="container">
-          <div className="section-header reveal">
-            <span className="section-tag">Our Team</span>
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Our Team</Eyebrow>
             <h2>Meet the team behind Shribi</h2>
             <p>Our team of experienced professionals who are passionate about building innovative software solutions.</p>
           </div>
-          <div className="about-team-grid">
+          <div className="hv-team-grid">
             {teamMembers.map((member) => {
               const isPlaceholder = member.image === teamPlaceholderImage
               return (
-                <article
-                  key={member.name}
-                  className={`about-team-card reveal ${member.delay}`.trim()}
-                >
-                  <figure
-                    className={`about-team-photo${isPlaceholder ? ' about-team-photo--placeholder' : ''}`}
-                  >
-                    <Image
-                      src={member.image}
-                      alt={isPlaceholder ? `${member.name} profile placeholder` : member.name}
-                      width={320}
-                      height={100}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  <div className="about-team-body">
-                    <h3>{member.name}</h3>
-                    <p className="about-team-role">{member.role}</p>
-                    <p>{member.bio}</p>
-                    <span className="about-team-linkedin" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                      </svg>
-                    </span>
-                  </div>
-                </article>
+                <div key={member.name} className={`reveal ${member.delay}`.trim()}>
+                  <article className="hv-team-card">
+                    <figure className={`hv-team-photo${isPlaceholder ? ' hv-team-photo--placeholder' : ''}`}>
+                      <Image
+                        src={member.image}
+                        alt={isPlaceholder ? `${member.name} profile placeholder` : member.name}
+                        fill
+                        sizes="(max-width: 640px) 90vw, 260px"
+                      />
+                    </figure>
+                    <div className="hv-team-body">
+                      <h3>{member.name}</h3>
+                      <p className="hv-team-role">{member.role}</p>
+                      <p>{member.bio}</p>
+                    </div>
+                  </article>
+                </div>
               )
             })}
           </div>
         </div>
       </section>
 
-      {/* Founder Section */}
-
-      <section className="section section-light">
-        <div className="container about-founder-grid">
-          <figure className="about-founder-photo reveal">
-            <Image
-              src={founderImagePath}
-              alt="Shivram Chhonkar, Founder of Shribi Technologies"
-              width={480}
-              height={600}
-              loading="lazy"
-              decoding="async"
-            />
-          </figure>
-          <div className="about-founder-content reveal reveal-delay">
-            <span className="section-tag">Founder & Leadership</span>
-            <h2>Shivram Chhonkar</h2>
-            <p className="about-founder-role">Founder, Shribi Technologies</p>
-            <p>
-              Shribi Technologies is led by Shivram Chhonkar, a software professional with more than 14
-              years of experience in enterprise application development, product engineering, and digital
-              transformation initiatives.
-            </p>
-            <p>
-              Throughout his career, Shivram has contributed to the development and delivery of software
-              solutions for global organizations, including multinational companies such as R Systems
-              International and Fareportal.
-            </p>
-            <p>
-              With a strong background in building scalable technology platforms and managing software
-              delivery teams, Shivram brings strategic direction, technical excellence, and a
-              customer-focused approach to Shribi Technologies.
-            </p>
-          </div>
-          <aside className="about-expertise-card reveal reveal-delay-2">
-            <span className="section-tag">Areas of Expertise</span>
-            <ul className="about-expertise-list">
-              {expertiseItems.map((item) => (
-                <li key={item.label}>
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    aria-hidden="true"
-                  >
-                    {item.icon}
-                  </svg>
-                  {item.label}
-                </li>
-              ))}
-            </ul>
-          </aside>
-        </div>
-      </section>
-
-      <section className="section section-muted about-commitment">
-        <div className="container">
-          <div className="about-commitment-box reveal">
-            <div className="about-commitment-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z" />
-              </svg>
-            </div>
-            <div className="about-commitment-text">
-              <span className="section-tag">Our Commitment</span>
-              <h2>Technology that creates lasting value</h2>
-              <p>
-                At Shribi, we are committed to delivering reliable, scalable, and business-focused software
-                solutions that create lasting value for our clients. We believe technology should simplify
-                operations, improve productivity, and enable sustainable growth.
-              </p>
-            </div>
-            <Link href="/contact/" className="btn btn-primary">Get in touch →</Link>
-          </div>
-        </div>
-      </section>
-    </>
+      <CtaBand
+        eyebrow="Our Commitment"
+        title="Technology that creates lasting value"
+        text="At Shribi, we are committed to delivering reliable, scalable, and business-focused software solutions that create lasting value for our clients. We believe technology should simplify operations, improve productivity, and enable sustainable growth."
+        image={unsplash('1556761175-4b46a572b786', 1400)}
+      >
+        <Link href="/contact/" className="hv-pill-light btn-arrow">
+          Get in touch <Arrow />
+        </Link>
+      </CtaBand>
+    </div>
   )
 }

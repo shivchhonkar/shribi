@@ -1,18 +1,18 @@
 /* Shribi — brand tokens from logo */
 :root {
-  --blue-bright: #3b7fd9;
-  --blue-primary: #2563eb;
-  --blue-royal: #1d4ed8;
-  --blue-cyan: #38bdf8;
-  --blue-navy: #0f172a;
-  --blue-dark: #1e3a5f;
+  --blue-bright: #2f86f6;
+  --blue-primary: #0a63f0;
+  --blue-royal: #0650cc;
+  --blue-cyan: #1aa9f5;
+  --blue-navy: #061a44;
+  --blue-dark: #0b2d6b;
   --bg-deep: #050a14;
   --bg-surface: #070d18;
   --bg-card: rgba(17, 24, 39, 0.88);
   --bg-glass: rgba(30, 58, 95, 0.35);
   --text-primary: #f1f5f9;
   --text-muted: #94a3b8;
-  --border: rgba(56, 189, 248, 0.15);
+  --border: rgba(26, 169, 245, 0.15);
   --radius: 12px;
   --radius-lg: 20px;
   --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
@@ -83,8 +83,8 @@ ul {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 85% 42% at 50% -8%, rgba(37, 99, 235, 0.16), transparent 58%),
-    radial-gradient(ellipse 50% 35% at 100% 12%, rgba(56, 189, 248, 0.06), transparent 55%),
+    radial-gradient(ellipse 85% 42% at 50% -8%, rgba(10, 99, 240, 0.16), transparent 58%),
+    radial-gradient(ellipse 50% 35% at 100% 12%, rgba(26, 169, 245, 0.06), transparent 55%),
     var(--bg-deep);
 }
 
@@ -117,7 +117,7 @@ ul {
   height: 500px;
   top: -10%;
   right: -10%;
-  background: rgba(37, 99, 235, 0.14);
+  background: rgba(10, 99, 240, 0.14);
 }
 
 .glow-2 {
@@ -125,7 +125,7 @@ ul {
   height: 400px;
   bottom: 20%;
   left: -15%;
-  background: rgba(56, 189, 248, 0.05);
+  background: rgba(26, 169, 245, 0.05);
 }
 
 /* Hero */
@@ -194,7 +194,7 @@ ul {
   height: min(55vw, 520px);
   top: 15%;
   right: 5%;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.45) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(26, 169, 245, 0.45) 0%, transparent 70%);
   animation: ambient-drift 14s ease-in-out infinite;
 }
 
@@ -203,7 +203,7 @@ ul {
   height: min(40vw, 380px);
   bottom: 10%;
   right: 25%;
-  background: radial-gradient(circle, rgba(37, 99, 235, 0.35) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(10, 99, 240, 0.35) 0%, transparent 70%);
   animation: ambient-drift 18s ease-in-out infinite reverse;
 }
 
@@ -370,7 +370,7 @@ ul {
 .btn-primary {
   background: linear-gradient(135deg, var(--blue-primary), var(--blue-royal));
   color: #fff;
-  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.45);
+  box-shadow: 0 8px 24px rgba(10, 99, 240, 0.45);
 }
 
 .btn-ghost {
@@ -381,7 +381,7 @@ ul {
 
 .btn-ghost:hover {
   border-color: var(--blue-cyan);
-  background: rgba(56, 189, 248, 0.08);
+  background: rgba(26, 169, 245, 0.08);
 }
 
 .btn-full {
@@ -425,7 +425,7 @@ ul {
   margin-inline: auto;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid rgba(56, 189, 248, 0.22);
+  border: 1px solid rgba(26, 169, 245, 0.22);
   box-shadow:
     0 28px 56px rgba(0, 0, 0, 0.5),
     0 0 0 1px rgba(255, 255, 255, 0.04) inset;
@@ -474,7 +474,7 @@ ul {
   height: auto;
   max-width: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 0 48px rgba(56, 189, 248, 0.35))
+  filter: drop-shadow(0 0 48px rgba(26, 169, 245, 0.35))
     drop-shadow(0 24px 40px rgba(0, 0, 0, 0.5));
   user-select: none;
   -webkit-user-drag: none;
@@ -490,8 +490,8 @@ ul {
   border-radius: 50%;
   background: radial-gradient(
     circle,
-    rgba(56, 189, 248, 0.28) 0%,
-    rgba(37, 99, 235, 0.12) 45%,
+    rgba(26, 169, 245, 0.28) 0%,
+    rgba(10, 99, 240, 0.12) 45%,
     transparent 70%
   );
   animation: globe-glow-pulse 5s ease-in-out infinite;
@@ -524,7 +524,7 @@ ul {
   z-index: 1;
   width: 96%;
   height: 96%;
-  border-color: rgba(56, 189, 248, 0.18);
+  border-color: rgba(26, 169, 245, 0.18);
   border-style: dashed;
   animation: orbit-spin 28s linear infinite;
 }
@@ -533,7 +533,7 @@ ul {
   z-index: 1;
   width: 78%;
   height: 78%;
-  border-color: rgba(37, 99, 235, 0.22);
+  border-color: rgba(10, 99, 240, 0.22);
   animation: orbit-spin-reverse 20s linear infinite;
 }
 
@@ -548,7 +548,7 @@ ul {
   margin: -4px 0 0 -4px;
   border-radius: 50%;
   background: var(--blue-cyan);
-  box-shadow: 0 0 12px rgba(56, 189, 248, 0.9), 0 0 24px rgba(56, 189, 248, 0.4);
+  box-shadow: 0 0 12px rgba(26, 169, 245, 0.9), 0 0 24px rgba(26, 169, 245, 0.4);
   animation: node-orbit var(--node-speed, 12s) linear infinite;
 }
 
@@ -630,9 +630,9 @@ ul {
 }
 
 .hero-product-chip:hover {
-  border-color: rgba(56, 189, 248, 0.5);
+  border-color: rgba(26, 169, 245, 0.5);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 8px 20px rgba(10, 99, 240, 0.25);
 }
 
 /* Logo showcase (legacy — kept for reference if re-enabled) */
@@ -665,7 +665,7 @@ ul {
   margin: 0;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  border: 1px dashed rgba(56, 189, 248, 0.25);
+  border: 1px dashed rgba(26, 169, 245, 0.25);
   pointer-events: none;
   z-index: 0;
 }
@@ -694,7 +694,7 @@ ul {
 
 .hero-product:hover .hero-product-card {
   transform: scale(1.08);
-  border-color: rgba(56, 189, 248, 0.55);
+  border-color: rgba(26, 169, 245, 0.55);
 }
 
 .hero-product-card {
@@ -756,7 +756,7 @@ ul {
   max-width: min(120px, 70vw);
   max-height: min(120px, 70vw);
   object-fit: contain;
-  filter: drop-shadow(0 20px 40px rgba(37, 99, 235, 0.35));
+  filter: drop-shadow(0 20px 40px rgba(10, 99, 240, 0.35));
   animation: float 6s ease-in-out infinite;
 }
 
@@ -845,7 +845,7 @@ ul {
 
 .card:hover {
   transform: translateY(-4px);
-  border-color: rgba(56, 189, 248, 0.35);
+  border-color: rgba(26, 169, 245, 0.35);
   box-shadow: var(--shadow);
 }
 
@@ -855,7 +855,7 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.3), rgba(56, 189, 248, 0.15));
+  background: linear-gradient(135deg, rgba(10, 99, 240, 0.3), rgba(26, 169, 245, 0.15));
   border-radius: var(--radius);
   margin-bottom: 1.25rem;
   color: var(--blue-cyan);
@@ -949,11 +949,11 @@ ul {
 }
 
 .company-card--billint:hover {
-  border-color: rgba(37, 99, 235, 0.5);
+  border-color: rgba(10, 99, 240, 0.5);
 }
 
 .company-card--zamiwala:hover {
-  border-color: rgba(56, 189, 248, 0.45);
+  border-color: rgba(26, 169, 245, 0.45);
 }
 
 .company-card--care:hover {
@@ -1112,7 +1112,7 @@ ul {
 .service-card__link {
   display: inline-flex;
   margin-top: 1rem;
-  color: var(--blue-cyan, #2563eb);
+  color: var(--blue-cyan, #0a63f0);
   font-size: 0.875rem;
   font-weight: 600;
   text-decoration: underline;
@@ -1120,7 +1120,7 @@ ul {
 }
 
 .service-card:hover {
-  border-color: rgba(37, 99, 235, 0.4);
+  border-color: rgba(10, 99, 240, 0.4);
 }
 
 .service-num {
@@ -1204,7 +1204,7 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(37, 99, 235, 0.25);
+  background: rgba(10, 99, 240, 0.25);
   color: var(--blue-cyan);
   border-radius: 50%;
   font-size: 0.7rem;
@@ -1261,7 +1261,7 @@ ul {
 
 .progress-bar {
   height: 6px;
-  background: rgba(15, 23, 42, 0.8);
+  background: rgba(6, 26, 68, 0.8);
   border-radius: 999px;
   margin: 1.25rem 0 0.75rem;
   overflow: hidden;
@@ -1370,7 +1370,7 @@ ul {
 .form-row textarea:focus {
   outline: none;
   border-color: var(--blue-cyan);
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+  box-shadow: 0 0 0 3px rgba(26, 169, 245, 0.15);
 }
 
 .form-required {
@@ -1417,7 +1417,7 @@ ul {
   border-radius: 14px;
   box-shadow:
     0 14px 36px rgba(5, 150, 105, 0.38),
-    0 4px 12px rgba(15, 23, 42, 0.18);
+    0 4px 12px rgba(6, 26, 68, 0.18);
   animation: form-toast-in 0.38s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -1642,7 +1642,7 @@ ul {
 .footer-newsletter-form input {
   flex: 1;
   min-width: 0;
-  background: rgba(15, 23, 42, 0.6);
+  background: rgba(6, 26, 68, 0.6);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 8px;
   padding: 0.625rem 0.875rem;
@@ -1659,7 +1659,7 @@ ul {
   height: 40px;
   border: none;
   border-radius: 8px;
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
   cursor: pointer;
   display: flex;
@@ -2210,7 +2210,7 @@ ul {
 
 .industry-tile:hover {
   transform: translateY(-3px);
-  border-color: rgba(56, 189, 248, 0.35);
+  border-color: rgba(26, 169, 245, 0.35);
   box-shadow: var(--shadow);
 }
 
@@ -2222,7 +2222,7 @@ ul {
   align-items: center;
   justify-content: center;
   border-radius: 10px;
-  background: rgba(37, 99, 235, 0.14);
+  background: rgba(10, 99, 240, 0.14);
   color: var(--blue-cyan);
 }
 

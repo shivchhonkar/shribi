@@ -166,7 +166,7 @@ ul {
 }
 
 .brand-name {
-  text-transform: lowercase;
+  text-transform:uppercase; /* lowercase */
   background: linear-gradient(135deg, var(--text-primary), var(--blue-cyan));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

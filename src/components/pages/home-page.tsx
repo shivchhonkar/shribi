@@ -7,7 +7,7 @@ import HeroStatsBar from '@/components/home/hero-stats-bar'
 import TechStack from '@/components/home/tech-stack'
 import TestimonialsSlider from '@/components/home/testimonials-slider'
 import WhyMetricsPanel from '@/components/home/why-metrics-panel'
-import { ContactLinks, ServiceCard } from '@/components/shared/service-card'
+import { ContactLinks } from '@/components/shared/service-card'
 import { coreServices, industries } from '@/lib/content'
 import { IndustryIcon } from '@/lib/industry-icons'
 
@@ -209,229 +209,368 @@ const products = [
   },
 ]
 
+// Free photos from Unsplash (Unsplash License: free for commercial use, no attribution required).
+// They load from Unsplash's CDN, which Unsplash allows and recommends.
+const unsplash = (id: string, width: number) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${width}&q=80`
+
+const serviceImages: Record<string, string> = {
+  '/website-development-services/': unsplash('1499951360447-b19be8fe80f5', 800),
+  '/mobile-app-development-services/': unsplash('1512941937669-90a1b58e7e9c', 800),
+  '/billing-and-inventory-management-software/': '/assets/thumbnails/billint-thumbnail.webp',
+  '/school-erp/': '/assets/thumbnails/edufy-shribi.webp',
+  '/real-estate-website-development/': '/assets/thumbnails/zamiwala-thumbnail.webp',
+  '/ai-automation-and-integration/': unsplash('1677442135703-1787eea5ce01', 800),
+}
+
+const marqueeItems = [
+  'Website Development',
+  'Mobile App Development',
+  'Custom Software',
+  'Billing & Inventory',
+  'School ERP',
+  'Real Estate CRM',
+  'AI Integration',
+]
+
+const processSteps = [
+  {
+    step: '01',
+    title: 'Discover & plan',
+    text: 'We learn how your business works, agree on goals and scope, and set realistic timelines and milestones.',
+  },
+  {
+    step: '02',
+    title: 'Design',
+    text: 'Screens, user flows and architecture are designed and reviewed with you before development begins.',
+  },
+  {
+    step: '03',
+    title: 'Develop & test',
+    text: 'Agile sprints with measurable milestones, regular demos and security built in from the start.',
+  },
+  {
+    step: '04',
+    title: 'Launch & support',
+    text: 'We deploy, train your team and stay on with responsive, SLA-backed maintenance after launch.',
+  },
+]
+
+function Arrow() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  )
+}
+
+function Eyebrow({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
+  return <p className={`eyebrow${light ? ' eyebrow--light' : ''}`}>{children}</p>
+}
+
+function Sparkle({ className }: { className: string }) {
+  return (
+    <svg className={className} viewBox="0 0 40 40" aria-hidden="true">
+      <path d="M20 0c1.6 9.6 10.4 18.4 20 20-9.6 1.6-18.4 10.4-20 20-1.6-9.6-10.4-18.4-20-20C9.6 18.4 18.4 9.6 20 0z" />
+    </svg>
+  )
+}
+
+function HireBadge() {
+  return (
+    <Link href="#contact" className="hv-badge" aria-label="Hire us — talk to our team">
+      <svg className="hv-badge-ring" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <path id="hv-badge-path" d="M60 60m-42 0a42 42 0 1 1 84 0a42 42 0 1 1 -84 0" />
+        </defs>
+        <text>
+          <textPath href="#hv-badge-path">HIRE US • HIRE US • HIRE US • HIRE US •</textPath>
+        </text>
+      </svg>
+      <span className="hv-badge-core">
+        <Arrow />
+      </span>
+    </Link>
+  )
+}
+
 export default function HomePageContent() {
   return (
-    <>
-      <section className="hero hero--globe hero--banner" id="home">
-        <div className="container hero-shell">
-          <div className="hero-grid">
-            <div className="hero-content">
-              <h1 style={{fontWeight: 'normal', fontSize: '2.5rem'}}>
-                Custom Software, Website & Mobile App Development
-                <br />
-                for Growing Businesses
-              {/* We build software that <span className="gradient-text" style={{fontWeight: 'normal'}}>solves real business problems</span> */}
-                {/* Building digital solutions that <span className="gradient-text">scale with you</span> */}
-              </h1>
-              <p className="hero-lead">
-              Shribi helps businesses improve and manage their digital operations with <strong style={{color: '#475569', fontWeight: 'normal'}}>custom software development</strong>, <strong style={{color: '#475569', fontWeight: 'normal'}}>website and mobile application development</strong>, <strong style={{color: '#475569', fontWeight: 'normal'}}>billing software</strong>, <strong style={{color: '#475569', fontWeight: 'normal'}}>school ERP platforms</strong> and <strong style={{color: '#475569', fontWeight: 'normal'}}>AI-powered solutions</strong>. 
-              {/* We also build and operate our own products, including Billint, Zamiwala and Shribi Edufy. */}
-                {/* Shribi delivers modern software, cloud infrastructure, and business technology
-                tailored for growth — precise, reliable, and beautifully engineered. */}
+    <div className="hv">
+      {/* Hero */}
+      <section className="hv-hero" id="home">
+        <div className="container hv-hero-grid">
+          <div className="hv-hero-copy">
+            <Eyebrow>Software · Websites · Mobile Apps · AI</Eyebrow>
+            <h1>
+              Custom Software, Website &amp; <span className="hv-accent">Mobile App Development</span> for Growing
+              Businesses
+            </h1>
+            <p className="hv-lead">
+              Shribi helps businesses improve and manage their digital operations with custom software development,
+              website and mobile application development, billing software, school ERP platforms and AI-powered
+              solutions.
+            </p>
+            <div className="hv-hero-actions">
+              <Link href="#services" className="btn btn-primary btn-arrow">
+                Explore Services <Arrow />
+              </Link>
+              <Link href="#contact" className="hv-text-link">
+                Talk to an expert
+              </Link>
+            </div>
+            <ul className="hv-hero-checks">
+              <li>Idea to launch under one team</li>
+              <li>Long-term support after launch</li>
+            </ul>
+          </div>
+
+          <div className="hv-collage" aria-hidden="true">
+            <span className="hv-dots hv-dots--top" />
+            <figure className="hv-tile hv-tile--a">
+              <Image src={unsplash('1758873268695-1b55590e507a', 900)} alt="" fill sizes="(max-width: 900px) 45vw, 260px" priority />
+            </figure>
+            <figure className="hv-tile hv-tile--b">
+              <Image src={unsplash('1551434678-e076c223a692', 800)} alt="" fill sizes="(max-width: 900px) 45vw, 260px" priority />
+            </figure>
+            <figure className="hv-tile hv-tile--c">
+              <Image src={unsplash('1563986768609-322da13575f3', 800)} alt="" fill sizes="(max-width: 900px) 45vw, 260px" priority />
+            </figure>
+            <HireBadge />
+            <Sparkle className="hv-sparkle hv-sparkle--lg" />
+            <Sparkle className="hv-sparkle hv-sparkle--sm" />
+          </div>
+        </div>
+      </section>
+
+      {/* Services marquee */}
+      <div className="hv-marquee" aria-hidden="true">
+        <div className="hv-marquee-track">
+          {[...marqueeItems, ...marqueeItems].map((item, i) => (
+            <span key={`${item}-${i}`}>
+              {item}
+              <Sparkle className="hv-marquee-star" />
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* About / partner */}
+      <section className="hv-section hv-about" id="why">
+        <div className="container">
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>About Shribi</Eyebrow>
+            <h2>A partner who understands your business</h2>
+          </div>
+          <div className="hv-about-grid">
+            <div className="hv-about-media reveal">
+              <figure className="hv-photo hv-photo--top">
+                <Image src={unsplash('1577962917302-cd874c4e31d2', 900)} alt="A team discussing a project plan in a meeting" fill sizes="(max-width: 900px) 90vw, 480px" />
+              </figure>
+              <figure className="hv-photo hv-photo--bottom">
+                <Image src={unsplash('1522071820081-009f0129c71c', 1200)} alt="Developers working together on laptops" fill sizes="(max-width: 900px) 90vw, 520px" />
+              </figure>
+              <HireBadge />
+            </div>
+            <div className="hv-about-copy reveal reveal-delay">
+              <p>
+                Our experience in building and operating our own products gives us a practical understanding of
+                development, deployment, maintenance and long-term support. Whether you need a website, business
+                application, mobile app or a custom software solution, we work closely with you to understand your
+                requirements and build something that fits your business.
               </p>
-              <div className="hero-actions">
-                <Link href="#services" className="btn btn-primary">
-                  Explore Services
-                </Link>
-                <Link href="#contact" className="btn btn-ghost">
-                  Talk to an expert
+              <WhyMetricsPanel />
+              <ul className="hv-checks">
+                <li>Transparent communication and realistic timelines</li>
+                <li>Agile delivery with measurable milestones</li>
+                <li>Long-term support after launch</li>
+                <li>Dedicated teams for enterprise-grade delivery</li>
+              </ul>
+              <Link href="/about-us/" className="btn btn-primary btn-arrow">
+                About Us <Arrow />
+              </Link>
+            </div>
+          </div>
+          <div className="hv-stats">
+            <HeroStatsBar />
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="hv-section hv-services" id="services">
+        <div className="container">
+          <div className="hv-head hv-head--split reveal">
+            <div>
+              <Eyebrow light>Our Services</Eyebrow>
+              <h2>Our Core Services</h2>
+              <p>Everything you need to build, run and grow your business online — delivered by one team.</p>
+            </div>
+            <Link href="/services/" className="hv-pill-light btn-arrow">
+              View All Services <Arrow />
+            </Link>
+          </div>
+          <div className="hv-service-grid">
+            {coreServices.map((service, i) => (
+              <div key={service.title} className={`reveal ${i % 3 === 1 ? 'reveal-delay' : i % 3 === 2 ? 'reveal-delay-2' : ''}`.trim()}>
+                <Link href={service.href} className={`hv-service${i === 1 ? ' hv-service--featured' : ''}`}>
+                  <figure className="hv-service-media">
+                    <Image src={serviceImages[service.href] || '/assets/services.webp'} alt="" fill sizes="(max-width: 900px) 90vw, 360px" />
+                  </figure>
+                  <div className="hv-service-body">
+                    <h3>{service.title}</h3>
+                    <p>{service.description}</p>
+                    <ul>
+                      {service.features.map((feature) => (
+                        <li key={feature}>{feature}</li>
+                      ))}
+                    </ul>
+                    <span className="hv-service-link">
+                      {service.linkLabel} <Arrow />
+                    </span>
+                  </div>
                 </Link>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why clients trust us */}
+      <section className="hv-section hv-trust" id="about">
+        <div className="container hv-trust-grid">
+          <div className="hv-trust-media reveal">
+            <figure className="hv-photo">
+              <Image src={unsplash('1600880292203-757bb62b4baf', 900)} alt="A client celebrating a successful project with the team" fill sizes="(max-width: 900px) 90vw, 480px" />
+            </figure>
+            <div className="hv-trust-note">
+              <strong>150+</strong>
+              <span>Projects delivered across India</span>
             </div>
-            <HeroBannerSlider />
           </div>
-          <HeroStatsBar />
-        </div>
-      </section>
-
-      
-
-      <section className="section section-muted about" id="about">
-        <div className="container">
-          <div className="section-header reveal">
-            {/* <span className="section-tag">Why Clients Trust Us</span> */}
-            {/* <h2>The company behind trusted Indian SaaS brands</h2> */}
-            <h2>Why Clients Trust Us</h2>
-            <p>
-              We deliver custom software, websites, mobile apps and business platforms
-              to businesses across India.
-            </p>
-          </div>
-          <div className="trust-grid">
-            {trustCards.map((card) => (
-              <article key={card.title} className={`trust-card reveal ${card.delay}`.trim()}>
-                <div className="card-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    {card.icon}
-                  </svg>
+          <div>
+            <div className="hv-head reveal">
+              <Eyebrow>Why Choose Us</Eyebrow>
+              <h2>Why Clients Trust Us</h2>
+              <p>We deliver custom software, websites, mobile apps and business platforms to businesses across India.</p>
+            </div>
+            <div className="hv-trust-cards">
+              {trustCards.map((card) => (
+                <div key={card.title} className={`reveal ${card.delay}`.trim()}>
+                  <article className="hv-trust-card">
+                    <span className="hv-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
+                        {card.icon}
+                      </svg>
+                    </span>
+                    <h3>{card.title}</h3>
+                    <p>{card.text}</p>
+                  </article>
                 </div>
-                <h3>{card.title}</h3>
-                <p>{card.text}</p>
-              </article>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="section section-services services" id="services">
+      {/* Process */}
+      <section className="hv-section hv-process" id="process">
         <div className="container">
-          <div className="section-header reveal">
-            {/* <span className="section-tag">What We Do Best</span> */}
-            <h2>Our Core Services</h2>
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Our Process</Eyebrow>
+            <h2>Step-by-step from idea to launch</h2>
+            <p>A clear, predictable way of working — so you always know what happens next.</p>
           </div>
-          <div className="services-grid">
-            {coreServices.map((service, i) => (
-              <ServiceCard
-                key={service.title}
-                icon={service.icon}
-                title={service.title}
-                description={service.description}
-                features={service.features}
-                href={service.href}
-                linkLabel={service.linkLabel}
-                flip
-                delayClass={
-                  i === 1
-                    ? 'reveal-delay'
-                    : i === 2
-                      ? 'reveal-delay-2'
-                      : i === 3
-                        ? 'reveal-delay-3'
-                        : ''
-                }
-              />
+          <ol className="hv-steps">
+            {processSteps.map((item, i) => (
+              <li key={item.step} className={`reveal ${i ? `reveal-delay${i > 1 ? `-${i}` : ''}` : ''}`.trim()}>
+                <div className="hv-step">
+                  <span className="hv-step-num">{item.step}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </div>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
       <TechStack />
 
-      <section className="section section-light companies" id="companies">
+      {/* Products */}
+      <section className="hv-section hv-work" id="companies">
         <div className="container">
-          <div className="section-header reveal">
-            {/* <span className="section-tag">Our Products</span> */}
-            <h2>The products we build and operate</h2>
-            <p>
-              Products built and operated by Shribi, committed to quality, support, and continuous innovation.
-            </p>
+          <div className="hv-head hv-head--split reveal">
+            <div>
+              <Eyebrow>Our Products</Eyebrow>
+              <h2>The products we build and operate</h2>
+              <p>Products built and operated by Shribi, committed to quality, support, and continuous innovation.</p>
+            </div>
           </div>
-          <div className="companies-grid">
+          <div className="hv-work-grid">
             {products.map((product) => (
-              <a
-                key={product.name}
-                href={product.href}
-                className={`company-card reveal ${product.delay}`.trim()}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={product.label}
-              >
-                <figure className="company-screenshot">
-                  <Image
-                    src={product.image}
-                    alt={product.alt}
-                    width={880}
-                    height={720}
-                    sizes="(max-width: 768px) 100vw, 360px"
-                  />
-                </figure>
-                <div className="company-card-body">
-                  <h3>{product.name}</h3>
-                  <p>{product.description}</p>
-                  <ul className="company-features">
-                    {product.features.map((f) => (
-                      <li key={f}>{f}</li>
-                    ))}
-                  </ul>
-                  <span className="company-link">{product.link}</span>
-                </div>
-              </a>
+              <div key={product.name} className={`reveal ${product.delay}`.trim()}>
+                <a href={product.href} className="hv-work-card" target="_blank" rel="noopener noreferrer" aria-label={product.label}>
+                  <figure className="hv-work-media">
+                    <Image src={product.image} alt={product.alt} fill sizes="(max-width: 768px) 100vw, 360px" />
+                  </figure>
+                  <div className="hv-work-body">
+                    <h3>{product.name}</h3>
+                    <p>{product.description}</p>
+                    <ul>
+                      {product.features.map((f) => (
+                        <li key={f}>{f}</li>
+                      ))}
+                    </ul>
+                    <span className="hv-work-link">{product.link}</span>
+                  </div>
+                </a>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      
-
-      <section className="section section-light testimonials" id="testimonials">
+      {/* Testimonials */}
+      <section className="section section-light testimonials hv-testimonials" id="testimonials">
         <div className="container">
-          <div className="section-header reveal">
-            {/* <span className="section-tag">Customer stories</span> */}
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Testimonials</Eyebrow>
             <h2>Trusted by teams who run on Shribi</h2>
-            <p>
-              Voices from schools, traders, and property teams using our products every day.
-            </p>
+            <p>Voices from schools, traders, and property teams using our products every day.</p>
           </div>
           <TestimonialsSlider items={testimonials} />
         </div>
       </section>
 
-      <section className="section section-muted industries" id="industries">
+      {/* Industries */}
+      <section className="hv-section hv-industries" id="industries">
         <div className="container">
-          <div className="section-header reveal">
-            {/* <span className="section-tag">Industries We Serve</span> */}
+          <div className="hv-head hv-head--center reveal">
+            <Eyebrow>Industries</Eyebrow>
             <h2>Industries We Serve</h2>
-            <p>
-              We serve businesses across various industries, from education to real estate and more.
-            </p>
+            <p>We serve businesses across various industries, from education to real estate and more.</p>
           </div>
-          <div className="industry-strip">
+          <div className="hv-industry-grid">
             {industries.map((name) => (
-              <article key={name} className="industry-strip-item reveal">
-                <div className="industry-tile__icon">
-                  <IndustryIcon name={name} />
-                </div>
-                <h3>{name}</h3>
-              </article>
+              <div key={name} className="reveal">
+                <article className="hv-industry">
+                  <span className="hv-icon">
+                    <IndustryIcon name={name} />
+                  </span>
+                  <h3>{name}</h3>
+                </article>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section section-light why" id="why">
-        <div className="container why-grid">
-          <div className="why-content reveal">
-            {/* <span className="section-tag">Why Partner With Us</span> */}
-            <h2>A partner who understands your business</h2>
-            <p>
-            Our experience in building and operating our own products gives us a practical understanding of development, deployment, maintenance and long-term support. This helps us approach every client project with a practical understanding of development, deployment, maintenance and long-term support. 
-            Whether you need a website, business application, mobile app or a custom software solution, we work closely with you to understand your requirements and build something that fits your business.
-            </p>
-            <ul className="why-list">
-              <li>
-                <span className="check" aria-hidden="true">
-                  ✓
-                </span>{' '}
-                Transparent communication and realistic timelines
-              </li>
-              <li>
-                <span className="check" aria-hidden="true">
-                  ✓
-                </span>{' '}
-                Agile delivery with measurable milestones
-              </li>
-              <li>
-                <span className="check" aria-hidden="true">
-                  ✓
-                </span>{' '}
-                Long-term support after launch
-              </li>
-              <li>
-                <span className="check" aria-hidden="true">
-                  ✓
-                </span>{' '}
-                Dedicated teams for enterprise-grade delivery
-              </li>
-            </ul>
-          </div>
-          <WhyMetricsPanel />
-        </div>
-      </section>
-
-      <section className="section section-contact contact" id="contact">
+      {/* Contact */}
+      <section className="section section-contact contact hv-contact" id="contact">
         <div className="container contact-grid">
           <div className="contact-info reveal">
-            {/* <span className="section-tag">Let&apos;s Connect</span> */}
+            <Eyebrow light>Let&apos;s Connect</Eyebrow>
             <h2>Let&apos;s talk about your project</h2>
             <p>Have an idea, a business problem to solve, or an existing system that needs improvement? Tell us a little about what you’re looking for.</p>
             <p>Share the basics below and our team will get back to you within one business day. If you’re still figuring things out, that’s fine too—we can discuss the right approach together.</p>
@@ -442,6 +581,6 @@ export default function HomePageContent() {
           <ContactForm />
         </div>
       </section>
-    </>
+    </div>
   )
 }

@@ -5,6 +5,7 @@ import ContactPageContent from '@/components/pages/contact-page'
 import { pageMetadata } from '@/lib/site'
 
 import '@/styles/contact.css'
+import '@/styles/site-v2.css'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Contact — Shribi Technologies',

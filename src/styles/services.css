@@ -6,7 +6,7 @@ body.page-services {
   --svc-section-y: clamp(3rem, 6vw, 5rem);
   --svc-card-gap: 1rem;
   background: #f1f5f9;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-services .page-bg {
@@ -41,11 +41,11 @@ body.page-services .section-muted {
 }
 
 body.page-services .section-dark {
-  background: linear-gradient(180deg, #0a1628 0%, #0f2744 100%);
+  background: linear-gradient(180deg, #051636 0%, #0a2a5c 100%);
 }
 
 body.page-services .section-services-dark {
-  background: linear-gradient(180deg, #0a1628 0%, #0f2744 100%);
+  background: linear-gradient(180deg, #051636 0%, #0a2a5c 100%);
 }
 
 /* Section headers */
@@ -83,12 +83,12 @@ body.page-services .section-services-dark {
 
 .page-services .section-light .section-header h2,
 .page-services .section-muted .section-header h2 {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-services .section-light .section-tag,
 .page-services .section-muted .section-tag {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 /* Header — stay readable over the light photo banner */
@@ -115,7 +115,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 .page-services .services-hero {
   position: relative;
   padding: calc(var(--header-h) + 2.75rem) 0 clamp(2.5rem, 5vw, 4rem);
-  background: linear-gradient(135deg, #0a1628 0%, #0f2744 48%, #0a1929 100%);
+  background: linear-gradient(135deg, #051636 0%, #0a2a5c 48%, #051638 100%);
   overflow: hidden;
   isolation: isolate;
 }
@@ -231,7 +231,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .services-hero .gradient-text {
-  background: linear-gradient(135deg, #60a5fa, #38bdf8);
+  background: linear-gradient(135deg, #60a5fa, #1aa9f5);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -254,17 +254,17 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .services-hero-actions .btn-primary {
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
   border-radius: 8px;
   padding: 0.8125rem 1.375rem;
   font-size: 0.9375rem;
   font-weight: 600;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  box-shadow: 0 4px 14px rgba(10, 99, 240, 0.35);
 }
 
 .page-services .services-hero-actions .btn-ghost {
-  background: rgba(15, 23, 42, 0.28);
+  background: rgba(6, 26, 68, 0.28);
   color: #fff;
   border: 1px solid rgba(255, 255, 255, 0.55);
   border-radius: 8px;
@@ -292,7 +292,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   border-radius: 14px;
   padding: 1.5rem 1.25rem 1.375rem;
   height: 100%;
-  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 18px rgba(6, 26, 68, 0.08);
   text-align: left;
 }
 
@@ -313,7 +313,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .service-icon--billing {
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  background: linear-gradient(135deg, #0a63f0, #0650cc);
 }
 
 .page-services .service-icon--erp {
@@ -333,13 +333,13 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .service-icon--ai {
-  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  background: linear-gradient(135deg, #0a9de6, #0284c7);
 }
 
 .page-services .service-card h3 {
   font-size: 0.9375rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   line-height: 1.35;
   margin-bottom: 0.625rem;
 }
@@ -371,7 +371,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   content: "✓";
   position: absolute;
   left: 0;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
 }
 
@@ -398,7 +398,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   justify-content: center;
   gap: 0.4rem;
   text-align: center;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.04);
 }
 
 .page-services .industry-tile__icon {
@@ -406,7 +406,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   height: 36px;
   border-radius: 10px;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -439,7 +439,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: rgba(37, 99, 235, 0.15);
+  background: rgba(10, 99, 240, 0.15);
   color: #60a5fa;
   display: flex;
   align-items: center;
@@ -476,16 +476,16 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr) auto;
   gap: clamp(1rem, 2.5vw, 2rem);
   align-items: center;
-  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 12px 40px rgba(6, 26, 68, 0.08);
 }
 
 .page-services .services-cta-text .section-tag {
-  color: #2563eb;
+  color: #0a63f0;
   text-align: left;
 }
 
 .page-services .services-cta-text h2 {
-  color: #0f172a;
+  color: #061a44;
   font-size: clamp(1.25rem, 2.5vw, 1.625rem);
   font-weight: 700;
   line-height: 1.25;
@@ -514,19 +514,19 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .services-cta-link svg {
-  color: #2563eb;
+  color: #0a63f0;
   flex-shrink: 0;
 }
 
 .page-services .services-cta-banner .btn-primary {
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
   border-radius: 8px;
   padding: 0.8125rem 1.5rem;
   font-size: 0.9375rem;
   font-weight: 600;
   white-space: nowrap;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  box-shadow: 0 4px 14px rgba(10, 99, 240, 0.35);
 }
 
 /* Responsive */
@@ -645,7 +645,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   border: 1px solid #e2e8f0;
   border-radius: 14px;
   padding: 1.35rem 1.2rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.04);
 }
 
 .page-services .landing-process-icon {
@@ -653,14 +653,14 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   align-items: center;
   justify-content: space-between;
   margin-bottom: 0.9rem;
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-services .landing-process-icon span {
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-services .landing-process-icon svg {
@@ -671,7 +671,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 .page-services .landing-process-card h3 {
   font-size: 0.9375rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.45rem;
 }
 
@@ -693,13 +693,13 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 1.25rem 1.4rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.04);
 }
 
 .page-services .landing-faq-item h3 {
   font-size: 0.9375rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.45rem;
   line-height: 1.4;
 }
@@ -720,7 +720,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #2563eb;
+  color: #0a63f0;
   margin-bottom: 0.85rem;
 }
 
@@ -746,8 +746,8 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .landing-related a:hover {
-  border-color: #2563eb;
-  color: #2563eb;
+  border-color: #0a63f0;
+  color: #0a63f0;
 }
 
 .page-services .location-city-grid {
@@ -806,7 +806,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .location-city-card a:hover {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 @media (max-width: 1100px) {
@@ -869,7 +869,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   border: 1px solid #e2e8f0;
   border-radius: 10px;
   box-shadow: none;
-  color: #0f172a;
+  color: #061a44;
   text-align: center;
 }
 
@@ -885,7 +885,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   margin: 0 auto;
   border-radius: 8px;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -996,13 +996,13 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   border: 1px solid #e2e8f0;
   border-radius: 14px;
   padding: 1.35rem 1.2rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.04);
 }
 
 .page-services .talent-skill-card h3 {
   font-size: 1.0625rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.45rem;
 }
 
@@ -1026,7 +1026,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   border: 1px solid #e2e8f0;
   border-radius: 16px;
   padding: 1.35rem 1.3rem 1.25rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.04);
 }
 
 .page-services .talent-profile-card__top {
@@ -1040,7 +1040,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 .page-services .talent-profile-card h3 {
   font-size: 1.0625rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   line-height: 1.3;
   margin: 0;
 }
@@ -1091,7 +1091,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   margin: 0;
   font-size: 0.875rem;
   font-weight: 600;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-services .talent-profile-skills p {
@@ -1160,7 +1160,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   padding: 0.8rem 0.95rem;
   border: 1px solid rgba(148, 163, 184, 0.18);
   border-radius: 12px;
-  background: rgba(15, 23, 42, 0.45);
+  background: rgba(6, 26, 68, 0.45);
   color: #e2e8f0;
   font-size: 0.875rem;
   font-weight: 600;
@@ -1170,13 +1170,13 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .workshop-tracks__tab--campus {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.28), rgba(14, 165, 233, 0.16));
+  background: linear-gradient(135deg, rgba(10, 99, 240, 0.28), rgba(14, 165, 233, 0.16));
   border-color: rgba(96, 165, 250, 0.28);
 }
 
 .page-services .workshop-tracks__tab:hover,
 .page-services .workshop-tracks__tab.is-active {
-  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  background: linear-gradient(135deg, #0a63f0, #0a9de6);
   border-color: transparent;
   color: #fff;
 }
@@ -1200,7 +1200,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 }
 
 .page-services .workshop-tracks__panel {
-  background: rgba(15, 23, 42, 0.55);
+  background: rgba(6, 26, 68, 0.55);
   border: 1px solid rgba(148, 163, 184, 0.16);
   border-radius: 18px;
   padding: 1.5rem 1.5rem 1.25rem;
@@ -1217,7 +1217,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  background: linear-gradient(135deg, #0a63f0, #0a9de6);
   color: #fff;
 }
 
@@ -1290,7 +1290,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 .page-services .workshop-tracks__course li {
   padding: 0.22rem 0.55rem;
   border-radius: 999px;
-  background: rgba(37, 99, 235, 0.22);
+  background: rgba(10, 99, 240, 0.22);
   color: #bfdbfe;
   font-size: 0.6875rem;
   font-weight: 700;
@@ -1338,7 +1338,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
   padding: 0.65rem 0.95rem;
   border-radius: 10px;
   background: #e2e8f0;
-  color: #0f172a;
+  color: #061a44;
   font-size: 0.8125rem;
   font-weight: 700;
 }
@@ -1401,7 +1401,7 @@ body.page-services .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-acti
 body.page-talent,
 body:has(.page-talent) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body:has(.page-talent) .page-bg {
@@ -1431,26 +1431,26 @@ body.page-talent .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hove
 body.page-talent .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-talent .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-talent .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-talent .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 body.page-talent .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active,
 .page-talent .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-talent .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 body.page-talent .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-talent .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 body.page-talent .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-talent .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 .page-talent .section {
@@ -1472,13 +1472,13 @@ body.page-talent .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-talent .section-header h2,
 .page-talent .section-light .section-header h2,
 .page-talent .section-muted .section-header h2 {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-talent .section-tag,
 .page-talent .section-light .section-tag,
 .page-talent .section-muted .section-tag {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-talent .section-header p {
@@ -1496,11 +1496,11 @@ body.page-talent .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-talent .services-hero h1 {
-  color: #0b1220;
+  color: #04122f;
 }
 
 .page-talent .services-hero .gradient-text {
-  color: #1d4ed8;
+  color: #0650cc;
   font-weight: 600;
   background: none;
   -webkit-text-fill-color: unset;
@@ -1512,14 +1512,14 @@ body.page-talent .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-talent .services-hero-actions .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
 }
 
 .page-talent .services-hero-actions .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 .page-talent .landing-breadcrumb ol,
@@ -1528,16 +1528,16 @@ body.page-talent .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-talent .landing-breadcrumb a:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-talent .why-partner-icon {
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-talent .why-partner-item h3 {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-talent .why-partner-item p {
@@ -1565,7 +1565,7 @@ body.page-talent .header:not(.scrolled):not(.nav-solid) .brand-name,
 /* AI automation page — light banner, same palette as the homepage */
 body:has(.page-ai) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body:has(.page-ai) .page-bg {
@@ -1595,26 +1595,26 @@ body.page-ai .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 body.page-ai .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-ai .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-ai .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-ai .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 body.page-ai .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active,
 .page-ai .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-ai .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 body.page-ai .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-ai .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 body.page-ai .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-ai .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 .page-ai .services-hero {
@@ -1628,11 +1628,11 @@ body.page-ai .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-ai .services-hero h1 {
-  color: #0b1220;
+  color: #04122f;
 }
 
 .page-ai .services-hero .gradient-text {
-  color: #1d4ed8;
+  color: #0650cc;
   font-weight: 600;
   background: none;
   -webkit-text-fill-color: unset;
@@ -1644,14 +1644,14 @@ body.page-ai .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-ai .services-hero-actions .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
 }
 
 .page-ai .services-hero-actions .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 .page-ai .landing-breadcrumb ol,
@@ -1660,7 +1660,7 @@ body.page-ai .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-ai .landing-breadcrumb a:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 @media (max-width: 1024px) {
@@ -1694,7 +1694,7 @@ body.page-ai .header:not(.scrolled):not(.nav-solid) .brand-name,
 /* Services index — light banner, same palette as the homepage */
 body:has(.page-services-hub) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body:has(.page-services-hub) .page-bg {
@@ -1724,26 +1724,26 @@ body.page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-links > li > 
 body.page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 body.page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active,
 .page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 body.page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-services-hub .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 body.page-services-hub .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-services-hub .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 .page-services-hub .services-hero {
@@ -1772,11 +1772,11 @@ body.page-services-hub .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-services-hub .services-hero h1 {
-  color: #0b1220;
+  color: #04122f;
 }
 
 .page-services-hub .services-hero .gradient-text {
-  color: #1d4ed8;
+  color: #0650cc;
   font-weight: 600;
   background: none;
   -webkit-text-fill-color: unset;
@@ -1788,14 +1788,14 @@ body.page-services-hub .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-services-hub .services-hero-actions .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
 }
 
 .page-services-hub .services-hero-actions .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 @media (max-width: 1024px) {
@@ -1815,7 +1815,7 @@ body.page-services-hub .header:not(.scrolled):not(.nav-solid) .brand-name,
 body:has(.page-web),
 body:has(.page-mobile) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body:has(.page-web) .page-bg,
@@ -1857,7 +1857,7 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-web .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-mobile .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-mobile .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-web .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
@@ -1868,14 +1868,14 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active
 .page-web .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active,
 .page-mobile .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-mobile .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 body.page-web .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 body.page-mobile .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-web .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-mobile .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 body.page-web .header:not(.scrolled):not(.nav-solid) .brand-name,
@@ -1883,8 +1883,8 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-web .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-mobile .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 .page-web .services-hero,
@@ -1901,12 +1901,12 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-web .services-hero h1,
 .page-mobile .services-hero h1 {
-  color: #0b1220;
+  color: #04122f;
 }
 
 .page-web .services-hero .gradient-text,
 .page-mobile .services-hero .gradient-text {
-  color: #1d4ed8;
+  color: #0650cc;
   font-weight: 600;
   background: none;
   -webkit-text-fill-color: unset;
@@ -1920,15 +1920,15 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-web .services-hero-actions .btn-ghost,
 .page-mobile .services-hero-actions .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
 }
 
 .page-web .services-hero-actions .btn-ghost:hover,
 .page-mobile .services-hero-actions .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 .page-web .landing-breadcrumb ol,
@@ -1940,7 +1940,7 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-web .landing-breadcrumb a:hover,
 .page-mobile .landing-breadcrumb a:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 @media (max-width: 1024px) {
@@ -2019,7 +2019,7 @@ body.page-mobile .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 body:has(.page-software) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body:has(.page-software) .page-bg {
@@ -2049,26 +2049,26 @@ body.page-software .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:ho
 body.page-software .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-software .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-software .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-software .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 body.page-software .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active,
 .page-software .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-software .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 body.page-software .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-software .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 body.page-software .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-software .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 .page-software .services-hero {
@@ -2082,11 +2082,11 @@ body.page-software .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-software .services-hero h1 {
-  color: #0b1220;
+  color: #04122f;
 }
 
 .page-software .services-hero .gradient-text {
-  color: #1d4ed8;
+  color: #0650cc;
   font-weight: 600;
   background: none;
   -webkit-text-fill-color: unset;
@@ -2098,14 +2098,14 @@ body.page-software .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-software .services-hero-actions .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
 }
 
 .page-software .services-hero-actions .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 .page-software .landing-breadcrumb ol,
@@ -2114,7 +2114,7 @@ body.page-software .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-software .landing-breadcrumb a:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 @media (max-width: 1024px) {

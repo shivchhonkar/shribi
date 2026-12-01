@@ -5,6 +5,7 @@ import ServicesPageContent from '@/components/pages/services-page'
 import { pageMetadata } from '@/lib/site'
 
 import '@/styles/services.css'
+import '@/styles/site-v2.css'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Services — Shribi Technologies',

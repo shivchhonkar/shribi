@@ -2,7 +2,7 @@
 
 body:has(.page-contact) {
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-contact {
@@ -10,7 +10,7 @@ body:has(.page-contact) {
   --contact-gutter: clamp(1rem, 4vw, 1.75rem);
   --contact-section-y: clamp(3.5rem, 6vw, 5rem);
   background: #f8fafc;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-contact .page-bg {
@@ -67,26 +67,26 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hov
 body.page-contact .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover,
 .page-contact .header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
 .page-contact .header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-contact .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 body.page-contact .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active,
 .page-contact .header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
 .page-contact .header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 body.page-contact .header:not(.scrolled):not(.nav-solid) .nav-toggle span,
 .page-contact .header:not(.scrolled):not(.nav-solid) .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .header:not(.scrolled):not(.nav-solid) .brand-name {
   background: none;
-  -webkit-text-fill-color: #0f172a;
-  color: #0f172a;
+  -webkit-text-fill-color: #061a44;
+  color: #061a44;
 }
 
 .page-contact .contact-hero .hero-content {
@@ -94,7 +94,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-contact .contact-hero .eyebrow {
-  color: #1d4ed8;
+  color: #0650cc;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -103,7 +103,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-contact .contact-hero h1 {
-  color: #0b1220;
+  color: #04122f;
   font-size: clamp(2.125rem, 3.8vw, 3.35rem);
   font-weight: 500;
   line-height: 1.08;
@@ -112,7 +112,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-contact .contact-hero .gradient-text {
-  color: #1d4ed8;
+  color: #0650cc;
   background: none;
   -webkit-text-fill-color: unset;
 }
@@ -172,7 +172,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-contact .contact-page__info .section-tag {
   display: inline-block;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -186,7 +186,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   line-height: 1.2;
   letter-spacing: -0.02em;
   margin-bottom: 0.75rem;
-  color: #0f172a;
+  color: #061a44;
 }
 
 .page-contact .contact-page__info > p {
@@ -211,7 +211,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   background: #fff;
-  color: #0f172a;
+  color: #061a44;
   text-decoration: none;
   text-align: left;
   transition: border-color 0.2s, background 0.2s;
@@ -231,7 +231,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   flex-shrink: 0;
   border-radius: 10px;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .page-contact .contact-page__detail-icon svg {
@@ -257,7 +257,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .contact-page__detail-value {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: #0f172a;
+  color: #061a44;
   line-height: 1.4;
 }
 
@@ -267,7 +267,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   border: 1px solid #e2e8f0;
   border-radius: 14px;
   padding: clamp(1.5rem, 3vw, 2rem);
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 12px 32px rgba(6, 26, 68, 0.06);
 }
 
 .page-contact .contact-form-panel__head {
@@ -277,7 +277,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .contact-form-panel__head h2 {
   font-size: clamp(1.25rem, 2vw, 1.5rem);
   font-weight: 500;
-  color: #0f172a;
+  color: #061a44;
   letter-spacing: -0.02em;
   margin-bottom: 0.35rem;
 }
@@ -325,7 +325,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   width: 100%;
   background: #f8fafc !important;
   border: 1px solid #e2e8f0 !important;
-  color: #0f172a !important;
+  color: #061a44 !important;
   border-radius: 10px !important;
   padding: 0.55rem 1rem !important;
   font-size: 0.9375rem !important;
@@ -352,8 +352,8 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .contact-form textarea:focus {
   outline: none;
   background: #fff !important;
-  border-color: #2563eb !important;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12) !important;
+  border-color: #0a63f0 !important;
+  box-shadow: 0 0 0 3px rgba(10, 99, 240, 0.12) !important;
 }
 
 .page-contact .contact-form textarea {
@@ -379,7 +379,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-contact .accent-text {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 /* Offices */
@@ -396,7 +396,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-contact .contact-page__offices-header .section-tag {
   display: inline-block;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -409,7 +409,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.5rem;
 }
 
@@ -435,7 +435,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .contact-office h3 {
   font-size: 1rem;
   font-weight: 600;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.35rem;
 }
 
@@ -447,7 +447,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-contact .contact-office a {
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.875rem;
   font-weight: 600;
 }
@@ -475,7 +475,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   position: relative;
   height: 220px;
   overflow: hidden;
-  background: #0f172a;
+  background: #061a44;
 }
 
 .page-contact .office-card__map iframe {
@@ -512,7 +512,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .office-card__body h3 {
   font-size: 1.0625rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.625rem;
 }
 
@@ -534,7 +534,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.8125rem;
   font-weight: 500;
   transition: color 0.2s;
@@ -547,7 +547,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 }
 
 .page-contact .office-card__link:hover {
-  color: #1d4ed8;
+  color: #0650cc;
 }
 
 /* Google reviews */
@@ -586,7 +586,7 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 .page-contact .google-reviews-panel h3 {
   font-size: 1.375rem;
   font-weight: 600;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.75rem;
 }
 
@@ -605,14 +605,14 @@ body.page-contact .header:not(.scrolled):not(.nav-solid) .brand-name,
 
 .page-contact .google-reviews-actions .btn-ghost {
   background: #fff;
-  color: #2563eb;
-  border: 1.5px solid #2563eb;
+  color: #0a63f0;
+  border: 1.5px solid #0a63f0;
 }
 
 .page-contact .google-reviews-actions .btn-ghost:hover {
   background: #eff6ff;
-  border-color: #1d4ed8;
-  color: #1d4ed8;
+  border-color: #0650cc;
+  color: #0650cc;
 }
 
 .page-contact .google-reviews-map {

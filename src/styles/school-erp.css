@@ -5,7 +5,7 @@ body.page-school-erp {
   --erp-gutter: clamp(1rem, 4vw, 1.75rem);
   --erp-section-y: clamp(2rem, 7vw, 3.5rem);
   background: #f1f5f9;
-  color: #0f172a;
+  color: #061a44;
 }
 
 body.page-school-erp .page-bg {
@@ -40,7 +40,7 @@ body.page-school-erp .section-muted {
 }
 
 body.page-school-erp .section.erp-cta {
-  background: linear-gradient(135deg, #0a1628 0%, #0f2744 55%, #0a1929 100%);
+  background: linear-gradient(135deg, #051636 0%, #0a2a5c 55%, #051638 100%);
   color: #fff;
 }
 
@@ -67,7 +67,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 
 .page-school-erp .section-tag {
   display: inline-block;
-  color: #2563eb;
+  color: #0a63f0;
   font-weight: 700;
   font-size: 0.6875rem;
   letter-spacing: 0.14em;
@@ -76,7 +76,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 }
 
 .page-school-erp .section-header h2 {
-  color: #0f172a;
+  color: #061a44;
   font-weight: 700;
   font-size: clamp(1.625rem, 2.8vw, 2.125rem);
   line-height: 1.2;
@@ -133,7 +133,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 }
 
 .page-school-erp .gradient-text {
-  background: linear-gradient(135deg, #60a5fa, #38bdf8);
+  background: linear-gradient(135deg, #60a5fa, #1aa9f5);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -155,13 +155,13 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 }
 
 .page-school-erp .btn-primary {
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
   border-radius: 8px;
   padding: 0.8125rem 1.375rem;
   font-size: 0.9375rem;
   font-weight: 600;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  box-shadow: 0 4px 14px rgba(10, 99, 240, 0.35);
 }
 
 .page-school-erp .btn-ghost {
@@ -181,7 +181,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 
 .page-school-erp .btn-cta-solid {
   background: #fff;
-  color: #0f2744;
+  color: #0a2a5c;
   border: 1px solid #fff;
   box-shadow: none;
 }
@@ -252,7 +252,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
   border: 1px solid #e2e8f0;
   border-radius: var(--radius-lg);
   padding: 1.5rem;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.06);
   transition:
     box-shadow var(--transition),
     border-color var(--transition),
@@ -262,7 +262,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 .page-school-erp .erp-why-card:hover,
 .page-school-erp .erp-module-card:hover {
   border-color: #bfdbfe;
-  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
+  box-shadow: 0 12px 28px rgba(10, 99, 240, 0.12);
   transform: translateY(-2px);
 }
 
@@ -272,7 +272,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
   height: 3rem;
   border-radius: 0.875rem;
   background: #eff6ff;
-  color: #2563eb;
+  color: #0a63f0;
   display: grid;
   place-items: center;
   margin-bottom: 1rem;
@@ -289,7 +289,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 
 .page-school-erp .erp-why-card:hover .erp-card-icon,
 .page-school-erp .erp-module-card:hover .erp-module-icon {
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
 }
 
@@ -297,7 +297,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 .page-school-erp .erp-module-card h3 {
   font-size: 1.0625rem;
   font-weight: 700;
-  color: #0f172a;
+  color: #061a44;
   margin-bottom: 0.5rem;
 }
 
@@ -369,7 +369,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 0.625rem;
-  background: #2563eb;
+  background: #0a63f0;
   color: #fff;
   display: grid;
   place-items: center;
@@ -420,16 +420,16 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 
 .page-school-erp .erp-tab:hover {
   border-color: #93c5fd;
-  color: #1d4ed8;
+  color: #0650cc;
 }
 
 .page-school-erp .erp-tab--active,
 .page-school-erp .erp-tab--active:hover {
-  background: #2563eb;
-  border-color: #2563eb;
+  background: #0a63f0;
+  border-color: #0a63f0;
   color: #fff;
   font-weight: 600;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  box-shadow: 0 4px 14px rgba(10, 99, 240, 0.35);
 }
 
 .page-school-erp .erp-module-card {
@@ -458,7 +458,7 @@ body.page-school-erp .header:not(.scrolled):not(.nav-solid) {
 .page-school-erp .erp-module-link {
   display: inline-block;
   margin-top: 0.75rem;
-  color: #2563eb;
+  color: #0a63f0;
   font-size: 0.8125rem;
   font-weight: 600;
 }

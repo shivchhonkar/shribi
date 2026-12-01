@@ -1,0 +1,329 @@
+/* Shribi theme — colours from the logo, layout language from the agency template.
+   Loaded after the other global styles so it can refine them site-wide. */
+
+:root {
+  --navy: #061a44;
+  --navy-2: #0a2560;
+  --navy-deep: #04122f;
+  --brand: #0a63f0;
+  --brand-dark: #0650cc;
+  --sky: #1aa9f5;
+  --sky-bright: #3cc0ff;
+  --sky-soft: #e8f4ff;
+  --ink: #061a44;
+  --ink-muted: #5b6785;
+  --surface-soft: #f3f6fb;
+  --line: #e3e9f3;
+  --topbar-h: 40px;
+  --nav-h: 72px;
+  --header-h: calc(var(--topbar-h) + var(--nav-h));
+
+  --blue-primary: var(--brand);
+  --blue-royal: var(--brand-dark);
+  --blue-cyan: var(--sky);
+  --blue-navy: var(--navy);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --topbar-h: 0px;
+  }
+}
+
+/* ---------- Top contact bar ---------- */
+.topbar {
+  height: var(--topbar-h);
+  background: var(--navy);
+  color: #dbe6ff;
+  font-size: 0.82rem;
+  overflow: hidden;
+  transition: height 0.25s ease;
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap: 1.5rem;
+}
+
+.topbar-contacts {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.topbar-contacts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: inherit;
+  transition: color var(--transition);
+}
+
+.topbar-contacts a:hover {
+  color: #fff;
+}
+
+.topbar-contacts svg {
+  width: 15px;
+  height: 15px;
+  color: var(--sky-bright);
+  flex-shrink: 0;
+}
+
+.topbar-social {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 0 0 0 2.75rem;
+}
+
+.topbar-social::before {
+  content: '';
+  position: absolute;
+  inset: 0 -100vw 0 0;
+  background: linear-gradient(90deg, var(--sky), var(--brand));
+  clip-path: polygon(22px 0, 100% 0, 100% 100%, 0 100%);
+  z-index: 0;
+}
+
+.topbar-social a {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  transition: transform var(--transition), background var(--transition);
+}
+
+.topbar-social a:hover {
+  transform: translateY(-2px);
+  background: #fff;
+  color: var(--navy);
+}
+
+.topbar-social svg.social-icon {
+  width: 13px;
+  height: 13px;
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    display: none;
+  }
+}
+
+/* ---------- Header: always solid, navy text, pill CTA ---------- */
+.header,
+.header.scrolled,
+.header.nav-solid {
+  height: auto;
+  background: #fff;
+  backdrop-filter: none;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 6px 24px rgba(6, 26, 68, 0.05);
+}
+
+.header.scrolled .topbar {
+  height: 0;
+}
+
+.header .nav {
+  height: var(--nav-h);
+}
+
+.header .nav-links > li > a,
+.header .nav-menu-btn,
+.header:not(.scrolled):not(.nav-solid) .nav-links > li > a,
+.header:not(.scrolled):not(.nav-solid) .nav-menu-btn {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.header .nav-links > li > a:hover,
+.header .nav-menu-btn:hover,
+.header:not(.scrolled):not(.nav-solid) .nav-links > li > a:hover,
+.header:not(.scrolled):not(.nav-solid) .nav-menu-btn:hover {
+  color: var(--brand);
+}
+
+.header .nav-links > li > a.nav-active,
+.header .nav-menu-btn.nav-active,
+.header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-active,
+.header:not(.scrolled):not(.nav-solid) .nav-menu-btn.nav-active {
+  color: var(--brand);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+.header .brand-name,
+.header:not(.scrolled):not(.nav-solid) .brand-name {
+  background: none;
+  -webkit-text-fill-color: var(--navy);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.header:not(.scrolled):not(.nav-solid) .nav-toggle span {
+  background: var(--navy);
+}
+
+.header .nav-links > li > a.nav-cta,
+.header:not(.scrolled):not(.nav-solid) .nav-links > li > a.nav-cta {
+  background: var(--navy);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: none;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.header .nav-links > li > a.nav-cta:hover {
+  background: var(--brand);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 900px) {
+  .header .nav-links {
+    top: var(--nav-h);
+  }
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(6, 26, 68, 0.18);
+}
+
+.btn-primary:hover {
+  background: var(--brand);
+  box-shadow: 0 12px 28px rgba(10, 99, 240, 0.3);
+}
+
+.btn-arrow svg {
+  width: 18px;
+  height: 18px;
+  transition: transform var(--transition);
+}
+
+.btn-arrow:hover svg {
+  transform: translateX(3px);
+}
+
+/* ---------- Shared section eyebrow (template-style tag with two dots) ---------- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 26px;
+  height: 14px;
+  flex-shrink: 0;
+  background:
+    radial-gradient(circle at 7px 7px, var(--sky) 6.5px, transparent 7px),
+    radial-gradient(circle at 19px 7px, var(--navy) 6.5px, transparent 7px);
+}
+
+.eyebrow--light {
+  color: #dbe6ff;
+}
+
+.eyebrow--light::before {
+  background:
+    radial-gradient(circle at 7px 7px, var(--sky-bright) 6.5px, transparent 7px),
+    radial-gradient(circle at 19px 7px, #fff 6.5px, transparent 7px);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  position: relative;
+  background: var(--navy-deep);
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 14px;
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.07) 0 6px, transparent 6px 12px);
+}
+
+.footer .brand-name {
+  color: #fff;
+  -webkit-text-fill-color: #fff;
+  background: none;
+}
+
+.footer-col h4 {
+  color: #fff;
+}
+
+.footer-col a:hover {
+  color: var(--sky-bright);
+}
+
+.footer .social-link:hover {
+  background: var(--sky);
+  border-color: var(--sky);
+  color: var(--navy);
+}
+
+/* The header is white on every page, so page-specific transparent-header rules
+   (school ERP, Billint, talent, AI…) must not turn it dark. */
+body .header {
+  background: #fff !important;
+  border-bottom: 1px solid var(--line) !important;
+}
+
+body .header .nav-links > li > a:not(.nav-cta),
+body .header .nav-menu-btn {
+  color: var(--ink) !important;
+}
+
+body .header .nav-links > li > a:not(.nav-cta):hover,
+body .header .nav-menu-btn:hover,
+body .header .nav-links > li > a.nav-active:not(.nav-cta),
+body .header .nav-menu-btn.nav-active {
+  color: var(--brand) !important;
+}
+
+body .header .brand-name {
+  background: none !important;
+  color: var(--navy) !important;
+  -webkit-text-fill-color: var(--navy) !important;
+}
+
+body .header .nav-toggle span {
+  background: var(--navy) !important;
+}
+
+/* Template-style pill buttons everywhere */
+.btn {
+  border-radius: 999px !important;
+}

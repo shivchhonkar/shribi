@@ -47,12 +47,12 @@
   background: rgba(255, 255, 255, 0.98);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid #e2e8f0;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 1px 3px rgba(6, 26, 68, 0.06);
 }
 
 .header.scrolled .brand-name,
 .header.nav-solid .brand-name {
-  background: linear-gradient(135deg, #0f172a, #2563eb);
+  background: linear-gradient(135deg, #061a44, #0a63f0);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -69,19 +69,19 @@
 .header.nav-solid .nav-links > li > a:hover,
 .header.scrolled .nav-menu-btn:hover,
 .header.nav-solid .nav-menu-btn:hover {
-  color: #0f172a;
+  color: #061a44;
 }
 
 .header.scrolled .nav-links > li > a.nav-active,
 .header.nav-solid .nav-links > li > a.nav-active,
 .header.scrolled .nav-menu-btn.nav-active,
 .header.nav-solid .nav-menu-btn.nav-active {
-  color: #2563eb;
+  color: #0a63f0;
 }
 
 .header.scrolled .nav-toggle span,
 .header.nav-solid .nav-toggle span {
-  background: #0f172a;
+  background: #061a44;
 }
 
 .nav {
@@ -153,7 +153,7 @@
   background: #fff;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+  box-shadow: 0 12px 32px rgba(6, 26, 68, 0.12);
   opacity: 0;
   visibility: hidden;
   transition:
@@ -179,7 +179,7 @@
 
 .nav-submenu a:hover {
   background: #f1f5f9;
-  color: #2563eb !important;
+  color: #0a63f0 !important;
 }
 
 @media (min-width: 769px) {
@@ -192,22 +192,22 @@
 }
 
 .nav-cta {
-  padding: 0.55rem 1.1rem !important;
-  background: #2563eb !important;
+  padding: 0.65rem 1.4rem !important;
+  background: #061a44 !important;
   color: #fff !important;
-  border-radius: 8px !important;
+  border-radius: 999px !important;
   box-shadow: none !important;
   font-weight: 600 !important;
   font-size: 0.875rem !important;
 }
 
 .nav-cta:hover {
-  background: #1d4ed8 !important;
+  background: #0a63f0 !important;
   color: #fff !important;
 }
 
 .nav-cta.nav-active {
-  background: #1d4ed8 !important;
+  background: #0a63f0 !important;
   color: #fff !important;
 }
 

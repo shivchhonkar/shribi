@@ -5,6 +5,7 @@ import Script from 'next/script'
 import '@/styles/styles.css'
 import '@/styles/header.css'
 import '@/styles/whatsapp-float.css'
+import '@/styles/theme.css'
 import FloatActions from '@/components/layout/float-actions'
 import { SITE_URL } from '@/lib/site'
 
